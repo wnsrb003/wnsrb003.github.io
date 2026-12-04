@@ -240,6 +240,7 @@ def parse_post(path: pathlib.Path) -> dict:
     except ValueError:
         date = datetime.fromtimestamp(path.stat().st_mtime)
     tags = [t.strip() for t in meta.get("tags", "").split(",") if t.strip()]
+    image = meta.get("image", "").strip()
 
     return {
         "slug": slug,
@@ -248,6 +249,8 @@ def parse_post(path: pathlib.Path) -> dict:
         "date": date,
         "date_str": date.strftime("%Y-%m-%d"),
         "tags": tags,
+        "image": image,
+        "image_alt": meta.get("image_alt", "").strip() or title,
         "body": body.strip(),
         "html": md_to_html(body.strip(), heading_shift=0, min_level=2),
         "path": path,
@@ -417,6 +420,36 @@ def render_index(posts: list[dict]) -> str:
     )
 
 
+def post_cover(post: dict) -> tuple[str, str]:
+    """Return (cover HTML, absolute image URL). Empty strings when no cover."""
+    if not post.get("image"):
+        return "", ""
+
+    path = pathlib.Path(post["image"])
+    alt = esc(post["image_alt"])
+    webp_rel = "../" + path.as_posix()
+    jpg = path.with_suffix(".jpg")
+
+    if jpg.exists():
+        img_rel = "../" + jpg.as_posix()
+        markup = (
+            "<picture>\n"
+            f'        <source srcset="{webp_rel}" type="image/webp">\n'
+            f'        <img src="{img_rel}" alt="{alt}" width="1672" height="941" '
+            'loading="eager" decoding="async">\n'
+            "      </picture>"
+        )
+        absolute = f"{SITE_URL}/{jpg.as_posix()}"
+    else:
+        markup = (
+            f'<img src="{webp_rel}" alt="{alt}" width="1672" height="941" '
+            'loading="eager" decoding="async">'
+        )
+        absolute = f"{SITE_URL}/{path.as_posix()}"
+
+    return f'    <figure class="post-cover">\n      {markup}\n    </figure>\n', absolute
+
+
 def render_post(post: dict) -> str:
     ld = {
         "@context": "https://schema.org",
@@ -432,13 +465,26 @@ def render_post(post: dict) -> str:
         "author": {"@type": "Person", "name": AUTHOR, "url": AUTHOR_URL},
     }
 
+    cover, cover_url = post_cover(post)
+    if cover_url:
+        ld["image"] = cover_url
+
+    image_meta = ""
+    if cover_url:
+        image_meta = (
+            f'<meta property="og:image" content="{cover_url}">\n'
+            '<meta property="og:image:width" content="1672">\n'
+            '<meta property="og:image:height" content="941">\n'
+            '<meta name="twitter:card" content="summary_large_image">\n'
+        )
+
     article = f"""  <article>
     <header class="post-header">
       <h1>{esc(post['title'])}</h1>
       <p class="post-lead">{esc(post['description'])}</p>
       <div class="meta"><time datetime="{post['date_str']}">{post['date_str']}</time></div>
     </header>
-    <div class="prose">
+{cover}    <div class="prose">
 {post['html']}
     </div>
   </article>
@@ -454,7 +500,8 @@ def render_post(post: dict) -> str:
         content=article,
         depth=1,
         head_extra='<meta property="og:type" content="article">\n'
-        '<script type="application/ld+json">\n'
+        + image_meta
+        + '<script type="application/ld+json">\n'
         + json.dumps(ld, ensure_ascii=False, indent=2)
         + "\n</script>",
     )

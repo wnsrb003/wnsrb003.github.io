@@ -307,6 +307,19 @@ a:hover {
   border-radius: 8px;
 }
 
+.post-cover {
+  margin: 0 0 2rem;
+}
+
+.post-cover picture,
+.post-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
 /* code ----------------------------------------------------------------- */
 
 code {

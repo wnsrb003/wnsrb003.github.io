@@ -11,6 +11,10 @@ cp posts/_template.md posts/새-글-슬러그.md   # 슬러그는 ASCII
 python3 build.py
 ```
 
+표지 이미지를 넣으려면 `assets/`에 파일을 두고 front matter에 `image: assets/파일.webp`를
+추가합니다. 같은 이름의 `.jpg`가 있으면 `<picture>`로 webp를 먼저 내보내고,
+og:image와 JSON-LD `image`에는 jpg를 씁니다.
+
 `build.py`가 `index.html`, `posts/<slug>.html`, `feed.xml`, `sitemap.xml`, `llms.txt`를 다시 만듭니다.
 생성된 HTML까지 함께 커밋해야 사이트에 반영됩니다.
 
@@ -21,6 +25,7 @@ index.html            목록 (JSON-LD Blog) — 생성물
 about.html            소개 (수동)
 404.html              오류 페이지 (수동)
 style.css             스타일 (라이트/다크 자동)
+assets/               글 표지 이미지 (webp + jpg)
 build.py              생성기 (표준 라이브러리만)
 posts/*.md            원본 글
 posts/*.html          글 페이지 — 생성물
