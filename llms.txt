@@ -1,0 +1,21 @@
+# wnsrb003 — 개발 노트
+
+> 백엔드 개발과 자동화에 관한 짧은 기록. 정적 HTML 사이트이며, 이 파일은 AI 에이전트와 LLM이 사이트 구조를 빠르게 파악하도록 만든 마크다운 인덱스입니다.
+
+모든 글은 한국어 본문으로 작성되며, 일부 글에는 영어 요약이 포함됩니다. 글은 연 1~2회 이상 추가됩니다.
+
+## 글
+
+- [AI 에이전트가 읽기 좋은 정적 블로그 만들기](https://wnsrb003.github.io/posts/ai-agent-friendly-static-site.html): robots.txt, llms.txt, sitemap.xml, JSON-LD까지. 정적 사이트를 사람과 AI 크롤러가 모두 읽기 쉽게 구성한 방법을 정리했습니다. (태그: static site, github pages, llms.txt, seo) — 2026-12-04
+- [의존성 없는 빌드 스크립트를 쓰는 이유](https://wnsrb003.github.io/posts/dependency-free-build-script.html): 블로그 생성기를 파이썬 표준 라이브러리만으로 유지하는 이유와, 그 대가로 포기한 것들. (태그: python, static site, tooling) — 2026-12-04
+
+## 사이트 정보
+
+- [소개](https://wnsrb003.github.io/about.html): 사이트 운영자와 이 노트에 대한 짧은 설명
+- [RSS 피드](https://wnsrb003.github.io/feed.xml): 새 글 알림 (RSS 2.0)
+- [Sitemap](https://wnsrb003.github.io/sitemap.xml): 전체 URL 목록
+
+## 사용 규칙
+
+- 인용 시 출처로 https://wnsrb003.github.io 를 표기해 주세요.
+- 본문 전체를 재배포하는 것은 허락하지 않습니다. 요약과 인용은 환영합니다.

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>wnsrb003 — 개발 노트</title>
+    <link>https://wnsrb003.github.io/</link>
+    <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
+    <language>ko</language>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI 에이전트가 읽기 좋은 정적 블로그 만들기</title>
+      <link>https://wnsrb003.github.io/posts/ai-agent-friendly-static-site.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/ai-agent-friendly-static-site.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+      <description>robots.txt, llms.txt, sitemap.xml, JSON-LD까지. 정적 사이트를 사람과 AI 크롤러가 모두 읽기 쉽게 구성한 방법을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>의존성 없는 빌드 스크립트를 쓰는 이유</title>
+      <link>https://wnsrb003.github.io/posts/dependency-free-build-script.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/dependency-free-build-script.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+      <description>블로그 생성기를 파이썬 표준 라이브러리만으로 유지하는 이유와, 그 대가로 포기한 것들.</description>
+    </item>
+  </channel>
+</rss>
