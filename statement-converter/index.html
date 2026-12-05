@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statement Converter — Bank statement PDF to CSV, entirely in your browser</title>
+<meta name="description" content="Turn bank and credit card statement PDFs into clean CSV, Excel-ready files and QIF. Everything runs locally — statements are never uploaded.">
+<link rel="canonical" href="https://wnsrb003.github.io/statement-converter/">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .site-header .wrap, main.ls-main { max-width: 1120px; }
+  .ls-hero h1, .ls-section h2, .ls-card h3, .ls-plan .amount, .ls-faq dt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Liberation Sans", "DejaVu Sans", "Helvetica Neue", Arial, sans-serif; }
+  .ls-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; padding: 48px 0 36px; }
+  .ls-hero h1 { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; letter-spacing: -0.03em; margin: 14px 0 14px; }
+  .ls-hero p.lead { font-size: 17px; line-height: 1.55; color: var(--muted, #6b7280); max-width: 34em; }
+  .ls-kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0f766e; }
+  .ls-kicker img { border-radius: 6px; }
+  .ls-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; align-items: center; }
+  .ls-btn { display: inline-block; padding: 11px 18px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 1px solid transparent; }
+  .ls-btn.primary { background: #1d4ed8; color: #fff; }
+  .ls-btn.ghost { border-color: #d1d5db; color: inherit; }
+  .ls-cta small { display: block; width: 100%; color: var(--muted, #6b7280); margin-top: 4px; }
+  .ls-shot { border-radius: 14px; border: 1px solid #e5e7eb; box-shadow: 0 24px 50px -28px rgba(15, 23, 42, 0.45); width: 100%; height: auto; display: block; }
+  .ls-section { padding: 42px 0; border-top: 1px solid #e5e7eb; }
+  .ls-section h2 { font-size: 24px; letter-spacing: -0.02em; margin-bottom: 8px; }
+  .ls-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; }
+  .ls-card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 18px; }
+  .ls-card h3 { font-size: 15px; margin: 0 0 6px; }
+  .ls-card p { margin: 0; font-size: 13.5px; line-height: 1.55; color: var(--muted, #6b7280); }
+  .ls-price { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 22px; max-width: 720px; }
+  .ls-plan { border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; }
+  .ls-plan.pro { border-color: #1d4ed8; box-shadow: 0 12px 30px -22px rgba(29, 78, 216, 0.6); }
+  .ls-plan .amount { font-size: 30px; font-weight: 700; letter-spacing: -0.02em; }
+  .ls-plan ul { margin: 12px 0 0; padding-left: 18px; font-size: 13.5px; line-height: 1.7; }
+  .ls-faq dt { font-weight: 700; margin-top: 16px; }
+  .ls-faq dd { margin: 4px 0 0; color: var(--muted, #6b7280); font-size: 14px; }
+  .ls-note { font-size: 12.5px; color: var(--muted, #6b7280); }
+  @media (max-width: 800px) {
+    .ls-hero { grid-template-columns: 1fr; gap: 24px; padding-top: 28px; }
+    .ls-grid, .ls-price { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">wnsrb003<span class="dim">/notes</span></a>
+    <nav>
+      <a href="./index.html">Statement Converter</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="../index.html">글</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap ls-main">
+  <section class="ls-hero">
+    <div>
+      <span class="ls-kicker"><img src="icon48.png" width="22" height="22" alt=""> Statement Converter for Chrome</span>
+      <h1>Your statement PDF, in a spreadsheet you can actually check.</h1>
+      <p class="lead">Statement Converter rebuilds the transaction table from a bank or credit card statement, reconciles it against the statement's own balances, and exports CSV, Excel-ready files or QIF. Everything happens in your browser — the PDF is never uploaded.</p>
+      <div class="ls-cta">
+        <!-- Replace href with the live Chrome Web Store URL after the listing is approved. -->
+        <a class="ls-btn primary" href="#pricing">Get Statement Converter</a>
+        <a class="ls-btn ghost" href="#how">How it works</a>
+        <small>Coming to the Chrome Web Store · 7-day Pro trial · no account</small>
+      </div>
+    </div>
+    <div>
+      <img class="ls-shot" src="screenshot-results.png" width="1280" height="800" alt="Statement Converter showing eight reconciled transactions imported from a statement PDF">
+    </div>
+  </section>
+
+  <section class="ls-section" id="how">
+    <h2>Three steps, and the numbers have to add up</h2>
+    <p class="ls-note">The reconciliation check is the point. A converter that silently loses a row is worse than typing it yourself.</p>
+    <div class="ls-grid">
+      <div class="ls-card">
+        <h3>1. Drop the PDF</h3>
+        <p>One statement, or a whole batch on Pro. Text-based PDFs from any bank; scans are refused with a clear message instead of guessed at.</p>
+      </div>
+      <div class="ls-card">
+        <h3>2. Review the rows</h3>
+        <p>Dates, descriptions, amounts and balances are editable. Statement Converter compares the rows with the opening and closing balances printed on the statement.</p>
+      </div>
+      <div class="ls-card">
+        <h3>3. Export</h3>
+        <p>CSV for Excel or Google Sheets, QIF for Quicken and bookkeeping apps, or copy straight into a sheet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ls-section">
+    <h2>Built for people who cannot upload the file</h2>
+    <div class="ls-grid">
+      <div class="ls-card">
+        <h3>Nothing leaves the tab</h3>
+        <p>There is no upload endpoint, no account, and no analytics. The extension has no host permissions and cannot read the pages you browse.</p>
+      </div>
+      <div class="ls-card">
+        <h3>US and European formats</h3>
+        <p>Both <code>1,234.56</code> and <code>1.234,56</code>, month-first and day-first dates, separate debit/credit columns or a single signed amount column.</p>
+      </div>
+      <div class="ls-card">
+        <h3>Honest about limits</h3>
+        <p>Every bank lays out a statement differently. Statement Converter flags what it could not read and tells you when the export does not reconcile.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ls-section" id="pricing">
+    <h2>Simple pricing</h2>
+    <p class="ls-note">Start free. Upgrade only if you process statements regularly.</p>
+    <div class="ls-price">
+      <div class="ls-plan">
+        <div class="amount">$0</div>
+        <div class="ls-note">Free forever</div>
+        <ul>
+          <li>3 statements per day</li>
+          <li>Editable review grid</li>
+          <li>Balance reconciliation</li>
+          <li>CSV export</li>
+        </ul>
+      </div>
+      <div class="ls-plan pro">
+        <div class="amount">$29<span style="font-size:14px;font-weight:500"> once</span></div>
+        <div class="ls-note">or $7 / month · 7-day trial</div>
+        <ul>
+          <li>Unlimited statements</li>
+          <li>Batch import</li>
+          <li>QIF export</li>
+          <li>Remember each bank's layout</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ls-section">
+    <h2>Questions</h2>
+    <dl class="ls-faq">
+      <dt>Does it work with my bank?</dt>
+      <dd>It works with any bank that produces a text-based PDF. Because every bank uses a different layout, Statement Converter lets you correct every field and tells you when the totals do not reconcile.</dd>
+      <dt>Are my statements uploaded?</dt>
+      <dd>No. Parsing and export run inside the extension page. The only network request is a license check when you activate Pro.</dd>
+      <dt>Can it read a scanned statement?</dt>
+      <dd>Not yet. A scan has no text layer, and Statement Converter says so rather than inventing numbers. OCR is on the roadmap.</dd>
+      <dt>Can I import into QuickBooks or Quicken?</dt>
+      <dd>Yes — CSV works nearly everywhere, and Pro adds QIF for Quicken and other bookkeeping apps.</dd>
+    </dl>
+  </section>
+
+  <p class="ls-note" style="padding: 24px 0 60px;">Statement Converter is an independent tool and is not affiliated with any bank, card issuer, or accounting software vendor. Read the <a href="./privacy.html">privacy policy</a>.</p>
+</main>
+</body>
+</html>

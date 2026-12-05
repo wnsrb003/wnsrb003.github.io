@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statement Converter Privacy Policy</title>
+<meta name="description" content="Statement Converter processes bank statement PDFs entirely in your browser. This policy explains what stays on your device and what a license check sends.">
+<link rel="canonical" href="https://wnsrb003.github.io/statement-converter/privacy.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">wnsrb003<span class="dim">/notes</span></a>
+    <nav>
+      <a href="./index.html">Statement Converter</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="../index.html">글</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <article>
+    <header class="post-header">
+      <h1>Statement Converter Privacy Policy</h1>
+      <p class="post-lead">Effective 5 December 2026 · Applies to the Statement Converter browser extension, version 1.x</p>
+    </header>
+    <div class="prose">
+      <p>Statement Converter turns bank and credit card statement PDFs into CSV, Excel-ready files and QIF. It is built so that the documents you open stay on your own computer.</p>
+
+      <h2>The short version</h2>
+      <ul>
+        <li><strong>We do not collect your statements.</strong> PDF files, the text extracted from them, and your edits are processed inside your browser and are never uploaded to us or anyone else.</li>
+        <li><strong>There is no account and no analytics.</strong> We do not use tracking pixels, advertising identifiers, or usage analytics.</li>
+        <li><strong>The only network request is a license check</strong>, and only if you activate a paid license. It sends your license key and a random device label to our payment provider — never a document, a file name, a page URL, or a transaction.</li>
+        <li><strong>We do not sell or share personal information.</strong> We have nothing to sell.</li>
+      </ul>
+
+      <h2>What is processed, and where</h2>
+      <p>When you choose a PDF:</p>
+      <ol>
+        <li>The file is read in the browser tab you opened.</li>
+        <li>Its text layer is parsed locally to rebuild the transaction table.</li>
+        <li>The result stays in that tab's memory so you can review and edit it.</li>
+        <li>When you export, a file is generated locally and saved through your browser's normal download.</li>
+      </ol>
+      <p>At no point is the PDF, the extracted text, the row data, the file name, or the page you were on transmitted to Statement Converter or to any third party.</p>
+
+      <h2>What is stored on your device</h2>
+      <p>Statement Converter uses the browser's local extension storage (<code>chrome.storage.local</code>) for a small amount of settings data:</p>
+      <ul>
+        <li>your reading options (date order, number format);</li>
+        <li>saved bank layouts, if you turn that Pro feature on;</li>
+        <li>the number of statements you have read today (for the free plan limit);</li>
+        <li>your license status, license key, and a random device instance label, if you activate a license.</li>
+      </ul>
+      <p>This data stays in your browser profile. Removing the extension deletes it. You can also clear it from the extension's own screens or by clearing extension data in Chrome.</p>
+      <p><strong>We never store your statements, transactions, or exported files.</strong> Closing the tab discards the imported document from memory.</p>
+
+      <h2>Network requests</h2>
+      <table>
+        <thead>
+          <tr><th>When</th><th>Where</th><th>What is sent</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>You activate a license key</td><td>Lemon Squeezy License API (<code>api.lemonsqueezy.com</code>)</td><td>the license key, a random instance name such as <code>Statement Converter 4f2a91c3</code>, and the instance id on later checks</td></tr>
+          <tr><td>Daily license re-validation</td><td>Lemon Squeezy License API</td><td>the license key and instance id</td></tr>
+          <tr><td>Optional Creem setup</td><td>Your own proxy endpoint, if the publisher configures one</td><td>the same license fields described above</td></tr>
+        </tbody>
+      </table>
+      <p>No document content, file name, page URL, browsing history, or transaction data is included in these requests. License traffic uses HTTPS.</p>
+      <p>If you never activate a license, Statement Converter works without any network request at all after installation.</p>
+
+      <h2>Payments</h2>
+      <p>Paid licenses are sold through a merchant of record (Lemon Squeezy, or Creem when configured by the publisher). When you buy, the payment provider collects your email address, payment details, and tax information under its own privacy policy. Statement Converter receives only the license key and the information needed to validate it; we do not receive or store your card details.</p>
+
+      <h2>Permissions</h2>
+      <p>Statement Converter asks for the smallest set of permissions it can work with:</p>
+      <ul>
+        <li><strong>storage</strong> — to remember your settings, usage count, saved layouts, and license status on your device.</li>
+        <li><strong>alarms</strong> — to re-check a paid license about once a day instead of on every click.</li>
+      </ul>
+      <p>Statement Converter has <strong>no host permissions</strong>. It cannot read the pages you browse, and it does not inject scripts into websites. PDFs are opened by you through the extension's own page.</p>
+
+      <h2>Financial information</h2>
+      <p>Statement Converter does not collect financial information. Statement contents are financial information, which is exactly why they are processed only on your device. The extension does not connect to banks, does not log in to bank accounts, and does not send statements to an AI service.</p>
+
+      <h2>Children</h2>
+      <p>Statement Converter is a business and personal finance utility intended for adults. It is not directed to children under 13, and we do not knowingly collect information from children.</p>
+
+      <h2>Your rights</h2>
+      <p>Because we do not hold your documents or an account for you, there is no server-side profile to access, correct, or delete. You can remove all locally stored extension data by uninstalling Statement Converter or clearing its extension storage.</p>
+      <p>For questions about a license purchase, or about this policy, contact us at <a href="mailto:wnsrb003@gmail.com">wnsrb003@gmail.com</a>. If you bought through Lemon Squeezy or Creem, you can also use that provider's customer portal for invoices and payment data.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the effective date above will change and the new version will be published at the same URL. Material changes will be noted in the extension's release notes.</p>
+
+      <h2>Contact</h2>
+      <p>Statement Converter is published by the independent developer behind <a href="https://wnsrb003.github.io/">wnsrb003.github.io</a>.<br>
+      Email: <a href="mailto:wnsrb003@gmail.com">wnsrb003@gmail.com</a></p>
+      <p>Statement Converter is not affiliated with any bank, credit card issuer, or accounting software vendor.</p>
+    </div>
+  </article>
+</main>
+</body>
+</html>
