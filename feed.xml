@@ -5,8 +5,15 @@
     <link>https://wnsrb003.github.io/</link>
     <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>12월 31일 지나면 끝이다 — 2026 국가건강검진, 예약이 안 잡힐 때의 순서</title>
+      <link>https://wnsrb003.github.io/posts/national-health-checkup-december-2026.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/national-health-checkup-december-2026.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2026년 국가건강검진은 12월 31일(목)까지입니다. 대상은 만 20세 이상 짝수년도 출생자이고, 지역세대주·직장가입자는 나이와 무관하며 비사무직은 매년입니다. 연말 예약이 막혔을 때 움직이는 순서, 6대 암검진 주기, 본인부담 기준, 전년도 미수검자 추가신청과 과태료 주체까지 법령·공단 기준으로 정리했습니다.</description>
+    </item>
     <item>
       <title>올해 한 게 없네? — 12월의 결산은 남의 자로 재는 일이다</title>
       <link>https://wnsrb003.github.io/posts/year-end-review-own-ruler.html</link>
