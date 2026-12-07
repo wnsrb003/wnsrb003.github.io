@@ -5,8 +5,15 @@
     <link>https://wnsrb003.github.io/</link>
     <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>12월 31일에 사라지는 돈 5가지 — 그런데 그중 절반은 사실 안 사라진다</title>
+      <link>https://wnsrb003.github.io/posts/year-end-money-expiry-2026.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/year-end-money-expiry-2026.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+      <description>12월 31일에 진짜 0이 되는 건 통신사 멤버십의 횟수형 혜택(무료 영화·VIP 선택권)과 문화누리카드 잔액입니다. 카드 포인트는 적립일부터 5년, 유효기간이 지난 기프티콘도 구매일부터 5년 안이면 90~95%를 돌려받습니다. 연차수당은 회사의 &#x27;사용촉진&#x27; 여부에 따라 갈리고, 미수령 환급금은 시효가 지나도 휴면으로 남아 청구할 수 있습니다. 2026년 기준 기한과 공식 조회처, 오늘 30분 체크리스트.</description>
+    </item>
     <item>
       <title>12월 31일 지나면 끝이다 — 2026 국가건강검진, 예약이 안 잡힐 때의 순서</title>
       <link>https://wnsrb003.github.io/posts/national-health-checkup-december-2026.html</link>
