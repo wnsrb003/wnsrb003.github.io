@@ -1,4 +1,1 @@
-# ads.txt — Google AdSense
-# 애드센스 승인 후 아래 줄의 pub-0000000000000000 을 실제 게시자 ID로 바꾸고
-# 맨 앞의 '# ' 를 지우세요. (형식: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0)
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-1261995965050048, DIRECT, f08c47fec0942fa0

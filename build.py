@@ -272,12 +272,9 @@ def load_posts() -> list[dict]:
 # HTML shells
 # --------------------------------------------------------------------------
 
-ADSENSE_BLOCK = """<!--
-  Google AdSense — 애드센스 승인 후 아래 두 줄의 주석을 풀고
-  ca-pub-XXXXXXXXXXXXXXXX 를 실제 게시자 ID로 바꾸세요.
-  <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
--->"""
+ADSENSE_BLOCK = """<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-1261995965050048">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1261995965050048" crossorigin="anonymous"></script>"""
 
 
 def page(
