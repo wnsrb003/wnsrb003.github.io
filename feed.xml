@@ -5,8 +5,15 @@
     <link>https://wnsrb003.github.io/</link>
     <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>보일러 &#x27;외출 모드&#x27; 누르면 난방비 더 나온다? — 12월 가스비 아끼는 진짜 기준표</title>
+      <link>https://wnsrb003.github.io/posts/boiler-away-mode-heating-cost-2026.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/boiler-away-mode-heating-cost-2026.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+      <description>외출 모드는 절약 버튼이 아니라 동파 방지 버튼입니다. 개별난방은 3시간 이내 외출이면 설정을 2~3℃ 낮추는 쪽이, 3일 이상 비울 때만 외출 모드가 유리합니다. 지역난방은 조절기 전원을 끄면 안 되고 현재 온도보다 2~3℃ 낮춰 두는 게 원칙입니다. 2026년 12월 서울 주택용 도시가스 22.5268원/MJ, 한난 동절기 115.59원/Mcal 기준으로 실제 요금 차이까지 계산했습니다.</description>
+    </item>
     <item>
       <title>1만원으로 점심을 못 먹는 시대 — 진짜 비싼 건 밥값이 아니라 &#x27;고르는 20분&#x27;이다</title>
       <link>https://wnsrb003.github.io/posts/lunch-price-decision-fatigue-2026.html</link>
