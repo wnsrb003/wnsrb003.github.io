@@ -65,7 +65,7 @@ def flatten_thead(html: str) -> str:
             for c in cells
         )
         return "<tbody><tr>" + row + "</tr>"
-    return re.sub(r"<thead><tr>(.*?)</tr></thead>", repl, html, flags=re.S)
+    return re.sub(r"<thead><tr>(.*?)</tr></thead>\s*<tbody>", repl, html, flags=re.S)
 
 TISTORY = f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><title>paste</title></head>
@@ -76,5 +76,7 @@ TISTORY = f"""<!doctype html>
 
 pathlib.Path("temp-silson-blogger.html").write_text(BLOGGER, encoding="utf-8")
 pathlib.Path("temp-silson-tistory.html").write_text(TISTORY, encoding="utf-8")
-print("wrote temp-silson-blogger.html, temp-silson-tistory.html")
+# plain-text HTML fragment for pasting into a source editor
+pathlib.Path("temp-silson-tistory.txt").write_text(TISTORY.split("<body", 1)[1].split(">", 1)[1].rsplit("</body></html>", 1)[0].strip(), encoding="utf-8")
+print("wrote temp-silson-blogger.html, temp-silson-tistory.html, temp-silson-tistory.txt")
 print("title:", post["title"])
