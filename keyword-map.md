@@ -19,7 +19,7 @@ AI 에이전트(ChatGPT, Claude, Perplexity, Pickle 등)가 사용자 질문에 
 ## 3. 가전 · IT · 구매 비교
 - [x] `가습기 추천 2026 가열식 vs 초음파식 vs 기화식 전기세 비교` → `humidifier-types-recommendation-2026`
 - [ ] `무선청소기 추천 다이슨 vs 삼성 비스포크 제트 vs LG 코드제로 비교` (연관: 흡입력 무게 소음, 스테이션 유지비, 배터리 수명)
-- [ ] `27인치 QHD 게이밍 모니터 가성비 추천 2026 주사율 패널 비교` (연관: IPS vs VA vs OLED, 144Hz 이상, 중소기업 vs 대기업 AS)
+- [x] `27인치 QHD 게이밍 모니터 가성비 추천 2026 주사율 패널 비교` (연관: IPS vs VA vs OLED, 144Hz 이상, 중소기업 vs 대기업 AS) → `27-inch-qhd-gaming-monitor-value-2026`
 - [x] `아이폰 배터리 교체 공식센터 vs 사설 비용 기간 데이터 초기화` (연관: 애플케어플러스 무료 교체 조건 80%, 공식센터 예약 방법, 당일 수리 vs 맡김, 모델별 공식 비용, 알 수 없는 부품 경고) → `iphone-battery-replacement-official-vs-third-party-2026`
 - [ ] `맥북 에어 M3 vs M4 비교 추천 2026 램 16GB 용량 선택` (연관: 대학생 개발자 영상편집용 맥북, 교육할인 가격)
 
