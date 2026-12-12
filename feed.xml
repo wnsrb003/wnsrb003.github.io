@@ -5,8 +5,15 @@
     <link>https://wnsrb003.github.io/</link>
     <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>파킹통장 금리 비교 2026년 12월 — 1금융권 vs 저축은행 한도, 1,000만·5,000만·1억 원 월 세후 이자</title>
+      <link>https://wnsrb003.github.io/posts/parking-account-rate-comparison-2026.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/parking-account-rate-comparison-2026.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2026년 12월 12일 공시로 확인한 파킹통장 금리 비교. 1금융권(카카오 1.80%·케이뱅크 1.81%·토스 1.00%)과 저축은행(다올 3.65%·우리금융저축은행 3.50%)을 1,000만·5,000만·1억 원 월 세후 이자(15.4%)로 계산했습니다. 광고 최고 연 8%가 30만 원에만 붙는 구조, 예금자보호 1억 원 시행일(2025-09-01)과 원금 9,660만 원 기준, 일복리 효과까지 정리합니다.</description>
+    </item>
     <item>
       <title>아이폰 배터리 교체 공식센터 vs 사설 — 2026년 12월 모델별 비용·소요시간·데이터 초기화 기준표</title>
       <link>https://wnsrb003.github.io/posts/iphone-battery-replacement-official-vs-third-party-2026.html</link>
