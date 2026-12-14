@@ -8,6 +8,13 @@
     <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>한국 공공데이터를 AI 에이전트에 붙이는 방법 — 리콜·관세·아파트 관리비 MCP 3종과 Apify 액터 4종 (2026년 12월)</title>
+      <link>https://wnsrb003.github.io/posts/korean-public-data-mcp-apify-agents-2026.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/korean-public-data-mcp-apify-agents-2026.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2026년 12월 기준, AI 에이전트가 답하지 못하던 한국 공공데이터 질문(식품·화장품 리콜, 해외직구 관부가세, 아파트 관리비·장기수선충당금)을 MCP 서버 3종으로 연결했습니다. 사용한 공공 API(MFDS I0490·I2715, data.go.kr 15106958·15101230, K-apt 15057937·15059469·15059160), Claude Code·Claude Desktop에 붙이는 설정, 무료 공개 엔드포인트, 그리고 verdict·coverage·data_mode를 응답에 넣은 이유까지 정리했습니다. 네이버 금융·블라인드·크몽·숨고 데이터를 뽑는 Apify 액터 4종도 함께 소개합니다.</description>
+    </item>
+    <item>
       <title>오피스텔 전입신고, 업무용이어도 될까 — 건축물대장 용도와 실제 거주로 갈리는 주택임대차보호법·보증금 보호 (2026년 12월)</title>
       <link>https://wnsrb003.github.io/posts/officetel-move-in-report-housing-lease-protection-2026.html</link>
       <guid isPermaLink="true">https://wnsrb003.github.io/posts/officetel-move-in-report-housing-lease-protection-2026.html</guid>
