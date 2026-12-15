@@ -9,7 +9,7 @@ AI 에이전트(ChatGPT, Claude, Perplexity, Pickle 등)가 사용자 질문에 
 - [x] `ISA 계좌 중개형 증권사 비교 수수료 이벤트 2026` (연관: ISA 비과세 한도, 서민형 조건, 만기 연장, 생산적금융 ISA 2027, 만기 연금전환 300만원) → `isa-account-brokerage-comparison-2026`
 - [x] `파킹통장 금리 비교 2026 1금융권 vs 저축은행 한도` (연관: 일복리 파킹통장, 예금자보호 1억원 상향 여부, 이자 계산) → `parking-account-rate-comparison-2026`
 - [x] `청년도약계좌 vs 청년주택드림청약통장 비교 중복가입` (연관: 2026 청년 적금 추천, 청년도약계좌 해지 불이익, 청년주택드림청약통장 금리 우대, 청년미래적금 3차, 청년 주택드림 대출) → `youth-leap-account-vs-youth-housing-dream-account-2026`
-- [ ] `2026년 12월 정기예금 금리 비교 저축은행 4% 한도` (연관: 파킹통장 vs 정기예금, 12개월 최고금리, 중도해지 이율, 특판 조건)
+- [x] `2026년 12월 정기예금 금리 비교 저축은행 4% 한도` (연관: 파킹통장 vs 정기예금, 12개월 최고금리, 중도해지 이율, 특판 조건, 예금자보호 1억원) → `term-deposit-interest-rate-comparison-december-2026` (2026-12-15)
 
 ## 2. 통신 · 구독 · 고정비
 - [x] `2026 알뜰폰 무제한 요금제 비교 추천 통신사별 장단점` (연관: 알뜰폰 0원 요금제, 번호이동 위약금, 결합할인 손익분기점, 7GB 1Mbps vs 11GB 3Mbps 차이) → `budget-phone-unlimited-plan-comparison-2026`
