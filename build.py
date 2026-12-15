@@ -292,6 +292,7 @@ def page(
     home = up + "index.html"
     css = up + "style.css"
     about = up + "about.html"
+    privacy = up + "privacy.html"
     feed = up + "feed.xml"
     llms = up + "llms.txt"
     sitemap = up + "sitemap.xml"
@@ -325,6 +326,7 @@ def page(
     <nav>
       <a href="{home}">글</a>
       <a href="{about}">소개</a>
+      <a href="{privacy}">개인정보</a>
       <a href="{feed}">RSS</a>
     </nav>
   </div>
@@ -334,7 +336,7 @@ def page(
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p>© {datetime.now().year} {esc(AUTHOR)} · <a href="https://github.com/wnsrb003">GitHub</a> · <a href="{llms}">llms.txt</a> · <a href="{sitemap}">Sitemap</a></p>
+    <p>© {datetime.now().year} {esc(AUTHOR)} · <a href="https://github.com/wnsrb003">GitHub</a> · <a href="{privacy}">개인정보처리방침</a> · <a href="{llms}">llms.txt</a> · <a href="{sitemap}">Sitemap</a></p>
   </div>
 </footer>
 </body>
@@ -403,7 +405,7 @@ def render_index(posts: list[dict]) -> str:
 
 <section class="about-box">
   <h2 class="section-title">이 사이트에 대해</h2>
-  <p>정적 HTML로만 만들어진 개인 기술 노트입니다. 광고·추적 스크립트 없이 빠르게 열리고, 사람과 AI 크롤러가 모두 읽기 쉬운 구조를 목표로 합니다. 글 목록은 <a href="llms.txt">llms.txt</a>에서 마크다운으로도 볼 수 있습니다.</p>
+  <p>정적 HTML로 만든 개인 기술 노트입니다. 자바스크립트 없이도 모든 글을 읽을 수 있고, 사람과 AI 크롤러가 모두 읽기 쉬운 구조를 목표로 합니다. 사이트 운영을 위해 Google AdSense 광고가 표시될 수 있으며, 광고와 쿠키에 대한 내용은 <a href="privacy.html">개인정보처리방침</a>에 적어 두었습니다. 글 목록은 <a href="llms.txt">llms.txt</a>에서 마크다운으로도 볼 수 있습니다.</p>
 </section>"""
 
     return page(
@@ -545,6 +547,7 @@ def render_sitemap(posts: list[dict]) -> str:
     entries = [
         (f"{SITE_URL}/", posts[0]["date_str"] if posts else datetime.now().strftime("%Y-%m-%d")),
         (f"{SITE_URL}/about.html", posts[-1]["date_str"] if posts else datetime.now().strftime("%Y-%m-%d")),
+        (f"{SITE_URL}/privacy.html", datetime.now().strftime("%Y-%m-%d")),
     ]
     entries += [(p["url"], p["date_str"]) for p in posts]
     body = "\n".join(
@@ -583,6 +586,7 @@ def render_llms(posts: list[dict]) -> str:
         "## 사이트 정보",
         "",
         f"- [소개]({SITE_URL}/about.html): 사이트 운영자와 이 노트에 대한 짧은 설명",
+        f"- [개인정보처리방침]({SITE_URL}/privacy.html): 쿠키·제3자 광고(Google AdSense)와 문의처 안내",
         f"- [RSS 피드]({SITE_URL}/feed.xml): 새 글 알림 (RSS 2.0)",
         f"- [Sitemap]({SITE_URL}/sitemap.xml): 전체 URL 목록",
         "",
