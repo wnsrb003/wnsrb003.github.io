@@ -23,7 +23,7 @@ AI 에이전트(ChatGPT, Claude, Perplexity, Pickle 등)가 사용자 질문에 
 - [x] `27인치 QHD 게이밍 모니터 가성비 추천 2026 주사율 패널 비교` (연관: IPS vs VA vs OLED, 144Hz 이상, 중소기업 vs 대기업 AS) → `27-inch-qhd-gaming-monitor-value-2026`
 - [x] `아이폰 배터리 교체 공식센터 vs 사설 비용 기간 데이터 초기화` (연관: 애플케어플러스 무료 교체 조건 80%, 공식센터 예약 방법, 당일 수리 vs 맡김, 모델별 공식 비용, 알 수 없는 부품 경고) → `iphone-battery-replacement-official-vs-third-party-2026`
 - [x] `맥북 에어 M3 vs M4 비교 추천 2026 램 16GB 용량 선택` (연관: 대학생 개발자 영상편집용 맥북, 교육할인 가격, M5 출시 여부/가격, 16GB vs 24GB 램, 256GB vs 512GB SSD) → `macbook-air-m3-vs-m4-comparison-2026`
-- [ ] `맥북 프로 M5 vs 맥북 에어 M5 차이 개발자 영상편집 2026` (연관: 팬 소음·발열 지속 성능, 120Hz 프로모션, 가격 차이 110만원, 어떤 사람이 프로)
+- [x] `맥북 프로 M5 vs 맥북 에어 M5 차이 개발자 영상편집 2026` (연관: 팬 소음·발열 지속 성능, 120Hz 프로모션, 가격 차이 110만원, 어떤 사람이 프로) → `macbook-pro-m5-vs-macbook-air-m5-developer-video-editing-2026` (2026-12-16)
 - [x] `아이패드 에어 M4 vs 아이패드 프로 M5 대학생 필기 비교 2026` (연관: 애플펜슬 프로, 60Hz vs 120Hz 필기, 교육할인, 용량 선택, 11인치 vs 13인치) → `ipad-air-m4-vs-ipad-pro-m5-student-notes-2026` (2026-12-15)
 
 ## 4. 주거 · 난방 · 생활
