@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연금저축 vs IRP 세액공제 한도 900만원 비교 2026 — 연말정산 환급액·12월 31일 납입 마감 · wnsrb003 — 개발 노트</title>
+<meta name="description" content="2026년 귀속 연말정산에서 연금저축은 연 600만원, IRP를 합하면 900만원까지 세액공제됩니다. 총급여 5,500만원 이하 16.5%·초과 13.2% 기준 최대 148만 5천원·118만 8천원, 위험자산 100% vs 70%, 중도인출·수수료 차이, 12월 31일 납입 마감과 2027년 청년 IRP 15% 개정까지 정리했습니다.">
+<meta name="author" content="박준규">
+<link rel="canonical" href="https://wnsrb003.github.io/posts/pension-savings-vs-irp-tax-credit-2026.html">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="wnsrb003 — 개발 노트">
+<meta property="og:title" content="연금저축 vs IRP 세액공제 한도 900만원 비교 2026 — 연말정산 환급액·12월 31일 납입 마감">
+<meta property="og:description" content="2026년 귀속 연말정산에서 연금저축은 연 600만원, IRP를 합하면 900만원까지 세액공제됩니다. 총급여 5,500만원 이하 16.5%·초과 13.2% 기준 최대 148만 5천원·118만 8천원, 위험자산 100% vs 70%, 중도인출·수수료 차이, 12월 31일 납입 마감과 2027년 청년 IRP 15% 개정까지 정리했습니다.">
+<meta property="og:url" content="https://wnsrb003.github.io/posts/pension-savings-vs-irp-tax-credit-2026.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="application/rss+xml" title="wnsrb003 — 개발 노트" href="https://wnsrb003.github.io/feed.xml">
+<link rel="stylesheet" href="../style.css">
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-1261995965050048">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1261995965050048" crossorigin="anonymous"></script>
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://wnsrb003.github.io/assets/pension-irp-tax-credit-cover.jpg">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "연금저축 vs IRP 세액공제 한도 900만원 비교 2026 — 연말정산 환급액·12월 31일 납입 마감",
+  "description": "2026년 귀속 연말정산에서 연금저축은 연 600만원, IRP를 합하면 900만원까지 세액공제됩니다. 총급여 5,500만원 이하 16.5%·초과 13.2% 기준 최대 148만 5천원·118만 8천원, 위험자산 100% vs 70%, 중도인출·수수료 차이, 12월 31일 납입 마감과 2027년 청년 IRP 15% 개정까지 정리했습니다.",
+  "url": "https://wnsrb003.github.io/posts/pension-savings-vs-irp-tax-credit-2026.html",
+  "mainEntityOfPage": "https://wnsrb003.github.io/posts/pension-savings-vs-irp-tax-credit-2026.html",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "inLanguage": "ko-KR",
+  "keywords": "연금저축, IRP, 세액공제, 연말정산, 연금저축펀드, 퇴직연금, 연금수령한도, 연금소득세, 12월 31일, 2026 연말정산",
+  "author": {
+    "@type": "Person",
+    "name": "박준규",
+    "url": "https://github.com/wnsrb003"
+  },
+  "image": "https://wnsrb003.github.io/assets/pension-irp-tax-credit-cover.jpg"
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">wnsrb003<span class="dim">/notes</span></a>
+    <nav>
+      <a href="../index.html">글</a>
+      <a href="../about.html">소개</a>
+      <a href="../privacy.html">개인정보</a>
+      <a href="../feed.xml">RSS</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <article>
+    <header class="post-header">
+      <h1>연금저축 vs IRP 세액공제 한도 900만원 비교 2026 — 연말정산 환급액·12월 31일 납입 마감</h1>
+      <p class="post-lead">2026년 귀속 연말정산에서 연금저축은 연 600만원, IRP를 합하면 900만원까지 세액공제됩니다. 총급여 5,500만원 이하 16.5%·초과 13.2% 기준 최대 148만 5천원·118만 8천원, 위험자산 100% vs 70%, 중도인출·수수료 차이, 12월 31일 납입 마감과 2027년 청년 IRP 15% 개정까지 정리했습니다.</p>
+      <div class="meta"><time datetime="2026-12-16">2026-12-16</time></div>
+    </header>
+    <figure class="post-cover">
+      <picture>
+        <source srcset="../assets/pension-irp-tax-credit-cover.webp" type="image/webp">
+        <img src="../assets/pension-irp-tax-credit-cover.jpg" alt="연금저축 병과 IRP 병이 나란히 있고 가운데 31일이 빨간 동그라미로 표시된 달력이 놓인 일러스트" width="1672" height="941" loading="eager" decoding="async">
+      </picture>
+    </figure>
+    <div class="prose">
+<p><strong>세 줄 요약.</strong> ① <strong>연금저축 600만원 + IRP 300만원, 합쳐서 900만원</strong>을 2026년 12월 31일까지 넣으면 총급여 5,500만원 이하는 최대 <strong>148만 5,000원</strong>, 5,500만원 초과는 최대 <strong>118만 8,000원</strong>을 연말정산에서 돌려받거나 덜 냅니다. ② <strong>목돈을 중간에 뺄 수 있어야 하거나 주식형 100%로 굴리고 싶으면 연금저축 600만원 먼저</strong>. ③ <strong>여윳돈을 55세까지 묶어둘 수 있다면 IRP에 추가 300만원</strong> — 단 IRP는 위험자산이 적립금의 70%로 제한되고, 법으로 정한 사유 없이는 중도인출이 되지 않습니다.</p>
+<p>연말정산에서 직장인이 직접 손댈 수 있으면서 효과가 큰 항목은 연금계좌 세액공제입니다. 그런데 12월이 되면 질문은 늘 두 가지로 좁혀집니다. <strong>"연금저축과 IRP 중 어디에 먼저 넣지?"</strong>, 그리고 <strong>"12월 31일에 넣으면 정말 올해 공제가 되나?"</strong> 이 글은 2026년 12월 16일 현재 시행 중인 소득세법 제59조의3, 국세청 안내, 금융감독원 통합연금포털 자료를 기준으로 두 질문에 숫자로 답합니다.</p>
+<p>이미 카드 소득공제와 월세 세액공제를 정리한 글이 있으니, 연말정산 전체 순서가 필요하면 <a href="https://wnsrb003.github.io/posts/year-end-tax-credit-vs-debit-card-25-percent-2026.html">2026 연말정산 신용카드·체크카드 비율</a>, ISA 계좌 비교는 <a href="https://wnsrb003.github.io/posts/isa-account-brokerage-comparison-2026.html">ISA 계좌 중개형 증권사 비교 2026</a>를 참고하세요.</p>
+<h2>2026년 연금저축·IRP 세액공제는 얼마까지 받나?</h2>
+<p><strong>연금저축은 연 600만원, 연금저축과 IRP(퇴직연금계좌)를 합치면 연 900만원까지 세액공제를 받습니다.</strong> 공제율은 총급여 5,500만원(종합소득금액 4,500만원) 이하 15%, 초과 12%이고, 지방소득세 10%를 더하면 실제 체감 환급률은 <strong>16.5%와 13.2%</strong>입니다.</p>
+<div class="table-wrap"><table><thead><tr><th>구분</th><th>세액공제 한도(연)</th><th>공제율(지방세 포함)</th><th>최대 절세액</th></tr></thead><tbody><tr><td>연금저축 단독</td><td>600만원</td><td>16.5% / 13.2%</td><td>99만원 / 79만 2,000원</td></tr><tr><td>IRP(퇴직연금) 포함 합산</td><td>900만원</td><td>16.5% / 13.2%</td><td>148만 5,000원 / 118만 8,000원</td></tr><tr><td>ISA 만기 전환 추가 한도</td><td>전환금액의 10%, 최대 300만원</td><td>위와 같음</td><td>최대 49만 5,000원 / 39만 6,000원</td></tr></tbody></table></div>
+<p>세액공제 한도와 납입 한도는 다릅니다. 연금저축과 퇴직연금을 합친 <strong>연간 납입 한도는 1,800만원</strong>이지만, 그중 세액공제 대상은 900만원까지입니다. 900만원을 넘겨 넣은 돈은 공제되지 않을 뿐 과세이연 혜택은 그대로 남습니다. DC형 퇴직연금에 내가 추가로 넣은 금액도 900만원 한도에 포함되지만, <strong>회사가 부담하는 사용자부담금은 공제 대상에서 빠집니다.</strong></p>
+<p>납입액별 세금 감소액은 이렇습니다. 낼 세금(결정세액)이 그만큼 남아 있다는 전제입니다.</p>
+<div class="table-wrap"><table><thead><tr><th>연간 공제 대상 납입액</th><th>총급여 5,500만원 이하 (16.5%)</th><th>총급여 5,500만원 초과 (13.2%)</th></tr></thead><tbody><tr><td>100만원</td><td>16만 5,000원</td><td>13만 2,000원</td></tr><tr><td>300만원</td><td>49만 5,000원</td><td>39만 6,000원</td></tr><tr><td>600만원</td><td>99만원</td><td>79만 2,000원</td></tr><tr><td>900만원</td><td>148만 5,000원</td><td>118만 8,000원</td></tr><tr><td>1,200만원 (ISA 전환 300만 포함)</td><td>148만 5,000원 + 49만 5,000원</td><td>118만 8,000원 + 39만 6,000원</td></tr></tbody></table></div>
+<h2>연금저축 600만원 + IRP 300만원, 왜 이 조합인가?</h2>
+<p><strong>연금저축 한 계좌에는 600만원을 넘겨 넣어도 공제가 600만원에서 멈추기 때문입니다.</strong> 나머지 300만원 한도는 IRP(또는 DC형 본인 추가납입)로 채워야 열립니다. 반대로 IRP 한 계좌에만 900만원을 넣어도 900만원 전부 공제받을 수 있습니다.</p>
+<div class="table-wrap"><table><thead><tr><th>연금저축 납입</th><th>IRP 납입</th><th>세액공제 대상 금액</th></tr></thead><tbody><tr><td>600만원</td><td>0원</td><td>600만원</td></tr><tr><td><strong>600만원</strong></td><td><strong>300만원</strong></td><td><strong>900만원</strong></td></tr><tr><td>400만원</td><td>500만원</td><td>900만원</td></tr><tr><td>0원</td><td>900만원</td><td>900만원</td></tr><tr><td>900만원</td><td>0원</td><td>600만원 (300만원은 공제 제외)</td></tr><tr><td>900만원</td><td>600만원</td><td>900만원 (초과 600만원은 공제 제외)</td></tr></tbody></table></div>
+<p>여러 증권사·은행에 계좌를 나눠 열어도 한도는 사람 기준으로 합산합니다. 국세청 상담 사례처럼 총급여 6,000만원 직장인이 연금저축 한 계좌에 900만원을 몰아 넣으면 300만원은 공제받지 못합니다. 반대로 IRP만 있고 연금저축이 없다면 IRP에 900만원을 넣어도 됩니다.</p>
+<p>ISA를 만기로 해지한 돈을 연금계좌로 옮기면 예외가 생깁니다. ISA 계약기간 만료일부터 <strong>60일 안에</strong> 연금저축·IRP로 넣으면 전환금액의 10%, 최대 300만원이 그해 공제 한도에 추가됩니다. 처음 가입한 날부터 3년이 지났다면 계약기간이 남아 있어도 만기된 것으로 봐줍니다. 900만원 위에 300만원을 더해 최대 1,200만원까지 공제되는 구조입니다.</p>
+<h2>연금저축펀드 vs IRP 핵심 비교표</h2>
+<div class="table-wrap"><table><thead><tr><th>비교 항목</th><th>연금저축(펀드·보험)</th><th>IRP(개인형 퇴직연금)</th></tr></thead><tbody><tr><td>가입 대상</td><td>국내 거주자 누구나</td><td>소득이 있는 자(근로자·자영업자·퇴직금 수령자 등)</td></tr><tr><td>세액공제 한도</td><td>연 600만원</td><td>연금저축과 합산 연 900만원 (IRP 단독 900만원 가능)</td></tr><tr><td>공제율</td><td>총급여 5,500만원 이하 16.5% / 초과 13.2%</td><td>동일</td></tr><tr><td>최대 환급액</td><td>99만원 / 79만 2,000원</td><td>148만 5,000원 / 118만 8,000원</td></tr><tr><td>위험자산 한도</td><td><strong>제한 없음 (주식형 100% 가능)</strong></td><td><strong>적립금의 70% 이내</strong>, 나머지 30% 이상 안전자산</td></tr><tr><td>투자 가능 상품</td><td>펀드·ETF(레버리지·인버스 제외)</td><td>예금·ELB 등 원리금보장형, 펀드·ETF, 일부 리츠</td></tr><tr><td>중도인출</td><td>계좌 유지한 채 인출 가능(세액공제분·수익에 16.5%)</td><td>법정 사유일 때만. 아니면 계좌 전체 해지</td></tr><tr><td>담보대출</td><td>금융사별로 가능(평가금액의 50~60% 수준)</td><td>제도상 길이 있지만 실제 취급 금융사가 사실상 없음</td></tr><tr><td>계좌관리 수수료</td><td>계좌 운용·자산관리 수수료 없음. 펀드·ETF 보수만</td><td>운용관리·자산관리 수수료 기관별 부과(비대면 개설 시 면제하는 증권사 많음)</td></tr><tr><td>55세 이후 연금수령</td><td>평가액 ÷ (11 − 연차) × 120% 한도, 연금소득세 3.3~5.5%</td><td>동일</td></tr><tr><td>추천 대상</td><td>목돈이 생길 수 있거나, 주식 비중을 100%까지 굴리려는 사람</td><td>55세까지 안 쓸 여윳돈으로 공제 한도를 끝까지 채우려는 사람</td></tr></tbody></table></div>
+<h3>위험자산 한도: 100% vs 70%</h3>
+<p>연금저축펀드는 주식형 ETF·펀드로 <strong>100%</strong> 운용할 수 있습니다. IRP와 DC형 퇴직연금은 퇴직연금 감독규정상 위험자산 투자 한도가 <strong>적립금의 70%</strong>이고, 나머지 30%는 예금·채권형 ETF 같은 안전자산으로 채워야 합니다. 적립금 1,000만원이면 주식형 ETF는 최대 700만원, 안전자산 최소 300만원입니다.</p>
+<p>2026년 10월 29일 정부가 발표한 '퇴직연금 기능강화 방안'에 IRP 위험자산 한도의 단계적 완화가 담겼습니다. 다만 <strong>2026년 12월 16일 현재 상향 폭과 시점은 정해지지 않았고 법 개정도 전이어서, 지금 운용에는 70% 한도가 그대로 적용됩니다.</strong> 70% 한도는 매수 시점의 적립금 기준으로 걸리고, 주가 상승으로 비중이 70%를 넘어도 대부분 추가 매수만 제한됩니다.</p>
+<h3>중도인출과 담보대출</h3>
+<p>연금저축은 계좌를 유지한 채 필요한 만큼 인출할 수 있고, 일부 증권사·보험사는 담보대출도 취급합니다. 대신 세액공제를 받은 납입액과 운용수익을 55세 전에 빼면 <strong>기타소득세 16.5%(지방소득세 포함)</strong>가 붙습니다. 공제받지 않은 납입 원금은 세금 없이 출금됩니다.</p>
+<p>IRP는 원칙적으로 중도인출이 막혀 있고, 아래 법정 사유가 있을 때만 가능합니다. 사유가 없으면 계좌 전체를 해지해야 합니다. 해지하면 세액공제받은 본인 납입분과 운용수익에 16.5%가 붙고, 퇴직금으로 옮겨온 이연퇴직소득에는 퇴직소득세가 붙습니다.</p>
+<div class="table-wrap"><table><thead><tr><th>IRP 중도인출 사유</th><th>과세</th></tr></thead><tbody><tr><td>무주택자가 본인 명의 주택 구입</td><td>연금외수령 → 16.5%</td></tr><tr><td>무주택자가 주거 목적 전세금·보증금 부담</td><td>연금외수령 → 16.5%</td></tr><tr><td>본인·배우자·부양가족이 6개월 이상 요양</td><td>연금수령 → 3.3~5.5%</td></tr><tr><td>5년 내 파산선고·개인회생 결정</td><td>연금수령 → 3.3~5.5%</td></tr><tr><td>재난으로 피해</td><td>연금수령 → 3.3~5.5%</td></tr><tr><td>퇴직연금 담보대출 원리금 상환</td><td>연금외수령 → 16.5%</td></tr></tbody></table></div>
+<p>학자금·결혼비용·생활비는 IRP 중도인출 사유에 없습니다. 담보대출은 법상 적립금의 50% 한도 내에서 허용되지만, 수급권 압류 금지 때문에 취급 금융사가 드물어 사실상 이용하기 어렵습니다.</p>
+<h3>계좌관리 수수료</h3>
+<p>연금저축펀드는 일반적으로 계좌 자체의 운용·자산관리 수수료가 따로 없고, 담은 펀드·ETF의 보수와 매매수수료만 나갑니다. IRP는 기관에 따라 운용관리·자산관리 수수료가 적립금에서 매년 차감됩니다(자료에 따라 연 0~0.5% 수준). 증권사에서 비대면으로 IRP를 개설하면 그 수수료를 0원으로 면제하는 곳이 많지만, 기관·상품별로 다르니 가입 전에 수수료율을 확인하는 게 좋습니다. 어느 쪽이든 ETF 총보수와 매매 비용은 별도로 발생합니다.</p>
+<h2>총급여 5,500만원 이하 16.5%, 초과 13.2% — 내 환급액 계산</h2>
+<p><strong>기준은 연봉 계약서 금액이 아니라 원천징수영수증의 총급여액입니다.</strong> 비과세 소득을 뺀 금액이라 연봉보다 작습니다. 근로소득 외에 사업·임대소득 등이 있으면 합산한 종합소득금액 4,500만원을 기준으로 삼습니다. 근로소득만 있는 경우 총급여 5,500만원에서 공제율이 갈립니다.</p>
+<div class="table-wrap"><table><thead><tr><th>총급여</th><th>공제율(지방세 포함)</th><th>300만원 넣을 때</th><th>600만원 넣을 때</th><th>900만원 넣을 때</th></tr></thead><tbody><tr><td>3,000만원</td><td>16.5%</td><td>49만 5,000원</td><td>99만원</td><td>148만 5,000원</td></tr><tr><td>4,500만원</td><td>16.5%</td><td>49만 5,000원</td><td>99만원</td><td>148만 5,000원</td></tr><tr><td>5,500만원</td><td>16.5%</td><td>49만 5,000원</td><td>99만원</td><td>148만 5,000원</td></tr><tr><td>7,000만원</td><td>13.2%</td><td>39만 6,000원</td><td>79만 2,000원</td><td>118만 8,000원</td></tr><tr><td>1억원</td><td>13.2%</td><td>39만 6,000원</td><td>79만 2,000원</td><td>118만 8,000원</td></tr></tbody></table></div>
+<p>같은 900만원을 넣어도 총급여 5,500만원 아래와 위의 차이는 <strong>29만 7,000원</strong>입니다. 다만 이 금액은 계산상 최대치이고, 다른 공제를 적용하고 남은 결정세액이 적으면 낸 세금 안에서만 돌려받습니다. 소득이 적어 결정세액이 50만원뿐이라면 148만 5,000원을 다 받지는 못합니다.</p>
+<h2>12월 연금저축·IRP 납입 마감일은 언제인가?</h2>
+<p><strong>2026년 귀속으로 인정받으려면 12월 31일(목)까지 계좌에 입금(납입)이 완료돼야 합니다.</strong> 세법은 과세기간(1월 1일~12월 31일)에 납입한 금액을 기준으로 정하고, 이체를 신청한 시각이 아니라 <strong>돈이 연금계좌에 들어가 납입으로 처리된 날</strong>이 기준입니다.</p>
+<p>날짜보다 시각이 함정입니다. <strong>12월 31일은 목요일이고 은행·관공서는 정상 영업일이지만, 국내 증시는 연말 휴장일입니다.</strong> 올해 마지막 거래일은 12월 30일(수)입니다. 금융사별 전산 마감은 하나로 정해져 있지 않고 12월 중순 공지로 확정됩니다. 지난해·재작년 각 사 공지에서 확인된 패턴은 이랬습니다.</p>
+<div class="table-wrap"><table><thead><tr><th>금융사 (공지 연도)</th><th>연금저축 마감</th><th>IRP 마감</th><th>추가로 필요한 절차</th></tr></thead><tbody><tr><td>미래에셋증권 (2025년 공지)</td><td>12월 31일 23:00</td><td>12월 31일 16:00</td><td>금융사 안내 확인</td></tr><tr><td>신한투자증권 (2025년 공지)</td><td>12월 31일 23:00</td><td>15:00 권장, 16:00 처리</td><td>알림톡·전화 승인</td></tr><tr><td>유안타증권 (2024년 공지)</td><td>12월 31일 23:50</td><td>12월 31일 16:30</td><td>입금 후 납입 처리</td></tr></tbody></table></div>
+<p>이 표는 <strong>과거 연도 공지</strong>로, 2026년 마감 시각은 가입 금융사의 12월 공지에서 직접 확인해야 합니다. 다만 흐름은 일정합니다. <strong>IRP는 오후 3~4시대에 닫히는 곳이 많고, 연금저축은 밤 늦게까지 받는 곳이 있지만 이체 도착·승인까지 걸리는 시간을 감안하면 밤 11시 목표는 위험합니다.</strong> 연말에는 이체가 몰려 평소보다 늦게 처리되기도 합니다.</p>
+<p>증권사 연금계좌는 이체와 납입이 한 동작이 아닌 경우가 있습니다. 타행 계좌에서 보낸 돈이 계좌에 들어온 뒤 알림톡·전화 승인이나 별도 '추가납입' 신청을 거쳐야 개인부담금으로 확정되기도 합니다. 입금 후 앱의 <strong>연간 납입내역에 2026년 귀속으로 잡혔는지</strong>까지 확인하고, 지정계좌 등록은 미리 해두는 편이 안전합니다.</p>
+<p>또 하나, 12월 31일이 증시 휴장이라 <strong>그날은 ETF 매수 주문이 체결되지 않습니다.</strong> 연금저축펀드 계좌에 현금이 들어가면 납입으로 인정되는 것이 일반적이지만, 이번 달에 ETF로 담아두고 싶다면 12월 30일(마지막 거래일) 전에 입금과 매수까지 끝내야 합니다. 새 계좌 개설과 본인 확인에도 영업일이 걸리므로, 처음 만드는 사람은 12월 20일을 넘기지 말고 여는 게 좋습니다. 결론은 <strong>12월 29일(화)~30일(수)까지 납입을 끝내는 것</strong>입니다.</p>
+<h2>55세 이후 연금수령 한도와 연금소득세 3.3~5.5%</h2>
+<p><strong>55세 이후 가입기간 5년이 지나고 해마다 정해진 연금수령한도 안에서 꺼내면 3.3~5.5%의 연금소득세만 냅니다.</strong> 연금수령한도는 그해 1월 1일(과세기간 개시일) 현재 계좌 평가액을 기준으로 계산합니다.</p>
+<p>연금수령한도 = 연금계좌 평가액 ÷ (11 − 연금수령연차) × 120%</p>
+<div class="table-wrap"><table><thead><tr><th>연금수령연차</th><th>평가액 대비 한도</th><th>평가액 1억원일 때</th></tr></thead><tbody><tr><td>1년차</td><td>12%</td><td>1,200만원</td></tr><tr><td>2년차</td><td>13.3%</td><td>1,333만원</td></tr><tr><td>5년차</td><td>20%</td><td>2,000만원</td></tr><tr><td>10년차</td><td>100% (사실상 전액)</td><td>1억원</td></tr><tr><td>11년차 이상</td><td>한도 없음</td><td>제한 없음</td></tr></tbody></table></div>
+<p>한도를 넘겨 찾은 금액은 연금외수령으로 보아 16.5%가 원천징수됩니다. 연차는 돈을 꺼내지 않아도 해마다 올라가고, 11년차부터는 한도 자체가 사라집니다.</p>
+<div class="table-wrap"><table><thead><tr><th>받는 나이(2026년 기준)</th><th>소득세</th><th>지방소득세 포함</th></tr></thead><tbody><tr><td>55~69세</td><td>5%</td><td>5.5%</td></tr><tr><td>70~79세</td><td>4%</td><td>4.4%</td></tr><tr><td>80세 이상</td><td>3%</td><td>3.3%</td></tr><tr><td>종신형 연금보험(2026년 수령분부터 연령 무관)</td><td>3%</td><td>3.3%</td></tr></tbody></table></div>
+<p>세액공제분과 운용수익에서 나오는 사적연금은 <strong>연 1,500만원 이하</strong>면 이 세율의 분리과세로 끝납니다. 1,500만원을 넘으면 받은 금액 전액을 다른 소득과 합쳐 종합과세하거나 15%(지방세 포함 16.5%) 분리과세 중 유리한 쪽을 고릅니다. IRP에 옮겨둔 퇴직금은 연금으로 받으면 퇴직소득세의 70%(10년차까지), 60%(10년 초과), 50%(20년 초과, 2026년 수령분부터)만 냅니다.</p>
+<h2>2026·2027년 세법 개정, 무엇이 바뀌나?</h2>
+<p><strong>2026년 귀속분의 한도(600만원·900만원)와 공제율(16.5%·13.2%)은 그대로입니다.</strong> 2025년 12월 23일 개정·2026년 7월 1일 시행된 소득세법에서도 이 조문은 바뀌지 않았습니다.</p>
+<div class="table-wrap"><table><thead><tr><th>시행 시점</th><th>내용</th><th>2026년 12월에 할 일</th></tr></thead><tbody><tr><td>2027년 1월 1일 이후 납입분</td><td>청년(15~34세, 군복무 최대 6년 차감)이 IRP 등 퇴직연금계좌에 넣으면 소득과 무관하게 세액공제율 15% (2026-12-02 국회 통과)</td><td>2026년에 넣는 돈은 종전 12%·15% 적용. 총급여 5,500만원 초과 청년은 2027년부터 IRP가 유리해짐</td></tr><tr><td>2027년 1월 1일 이후 납입분</td><td>연금저축 납입분 공제율과 900만원 한도는 변경 없음</td><td>연금저축 600만원 한도는 그대로</td></tr><tr><td>발표만 된 상태</td><td>IRP 위험자산 70% 한도 단계적 완화(2026-10-29 방안). 상향 폭·시점 미정, 법안 발의 전</td><td>지금은 70% 한도 적용</td></tr><tr><td>2026년 1월 1일 이후 연금수령분</td><td>종신형 연금보험 세율 3%(지방세 포함 3.3%), 퇴직금 20년 초과 수령 시 퇴직소득세 50%</td><td>이미 시행 중</td></tr></tbody></table></div>
+<p>총급여 5,500만원을 넘는 15~34세 청년은 눈여겨볼 만합니다. 올해 넣는 돈은 13.2% 공제이지만, 내년 1월 1일 이후 IRP에 넣는 돈부터는 16.5%가 됩니다. 다만 <strong>2026년 한도는 해가 지나면 사라지므로</strong>, 올해도 내년도 900만원을 다 채울 계획이라면 올해 몫은 13.2%라도 지금 채우는 편이 유리합니다. 올해 여윳돈이 300만원뿐이고 내년 납입 합계가 900만원에 못 미칠 예정이라면 내년 1월 IRP로 미루는 선택도 계산해볼 만합니다.</p>
+<h2>상황별 추천 — 나는 어디에 넣어야 하나?</h2>
+<div class="table-wrap"><table><thead><tr><th>내 상황</th><th>추천</th><th>이유</th></tr></thead><tbody><tr><td>55세까지 안 쓸 여윳돈이 있고 공제를 끝까지 채우겠다</td><td><strong>연금저축 600만원 + IRP 300만원</strong></td><td>합산 900만원 한도를 전부 사용, 최대 148만 5,000원</td></tr><tr><td>몇 년 안에 목돈이 필요할 수 있다</td><td><strong>연금저축 600만원 먼저</strong>, IRP는 신중</td><td>IRP는 법정 사유 없이 중도인출 불가, 해지 시 16.5%</td></tr><tr><td>주식형 ETF에 100% 투자하고 싶다</td><td><strong>연금저축펀드</strong></td><td>위험자산 한도 없음. IRP는 70% 상한</td></tr><tr><td>IRP 계좌만 이미 있다</td><td><strong>IRP에 900만원까지</strong></td><td>IRP 단독으로도 900만원 공제 가능</td></tr><tr><td>총급여 5,500만원 초과 청년(15~34세)</td><td>2026년 한도는 지금 채우고, 2027년부터 IRP 비중 확대</td><td>2027년부터 IRP 공제율 15%</td></tr><tr><td>ISA 만기자금을 받았다</td><td>만기 60일 내 <strong>연금계좌로 전환</strong></td><td>전환금액 10%, 최대 300만원 추가 공제</td></tr><tr><td>결정세액이 공제액보다 적다</td><td>넣는 만큼만 효과</td><td>세액공제는 낼 세금 범위 안에서만 적용</td></tr><tr><td>12월 29일을 넘겨 알게 됐다</td><td>무리한 밤 이체 대신 금융사 마감 확인, 안 되면 내년 1월에</td><td>1월 입금은 2027년 귀속</td></tr></tbody></table></div>
+<h2>자주 묻는 질문</h2>
+<h3>연금저축에 900만원을 다 넣으면 148만 5,000원을 받나요?</h3>
+<p>아니요. 연금저축 단독 세액공제 한도는 600만원이라, 900만원을 넣어도 공제 대상은 600만원입니다. 총급여 5,500만원 이하라면 99만원, 초과라면 79만 2,000원이 최대입니다. 나머지 300만원 한도는 IRP나 DC형 추가납입으로 채워야 합니다.</p>
+<h3>IRP에만 900만원을 넣어도 되나요?</h3>
+<p>네. IRP 단독으로도 합산 한도 900만원까지 세액공제를 받을 수 있습니다. 다만 IRP는 위험자산이 적립금의 70%로 제한되고 법정 사유 없이 중도인출이 되지 않으므로, 유연성이 필요하면 연금저축 600만원을 먼저 채우는 편이 낫습니다.</p>
+<h3>12월 31일에 넣으면 올해 공제가 되나요?</h3>
+<p>12월 31일까지 입금이 완료되면 2026년 귀속으로 인정됩니다. 다만 12월 31일은 증시 휴장일이고 금융사별 전산 마감이 오후 3~4시대(IRP)에 끊기는 곳이 많으며, 밤 이체는 다음 해로 넘어갈 수 있습니다. 12월 29~30일까지 납입을 끝내고 앱에서 2026년 납입내역을 확인하세요.</p>
+<h3>중도해지하면 세금을 얼마나 내나요?</h3>
+<p>세액공제를 받은 납입액과 운용수익을 55세 전에 해지·인출하면 기타소득세 16.5%(지방소득세 포함)가 붙습니다. 총급여 5,500만원 초과 근로자는 13.2%를 돌려받고 16.5%를 내는 구조라 원금에서 손해가 날 수 있습니다. 세액공제를 받지 않은 납입 원금은 세금이 없습니다.</p>
+<h3>55세가 되면 한 해에 얼마까지 받을 수 있나요?</h3>
+<p>연초 평가액 ÷ (11 − 연금수령연차) × 120%가 한도입니다. 평가액 1억원이면 1년차 1,200만원, 5년차 2,000만원, 10년차에는 전액, 11년차부터는 한도가 없습니다. 한도 안의 인출은 5.5%(70세 미만)~3.3%(80세 이상) 연금소득세로 분리과세되고, 초과분은 16.5%가 붙습니다.</p>
+<h3>2027년부터 청년 IRP 세액공제가 15%로 오른다는데?</h3>
+<p>2026년 12월 2일 국회를 통과한 소득세법 개정으로, 2027년 1월 1일 이후 15~34세(군복무 최대 6년 차감) 청년이 IRP 등 퇴직연금계좌에 납입하는 금액은 소득과 무관하게 15%(지방세 포함 16.5%) 공제를 받습니다. 2026년 12월에 넣는 돈은 종전 공제율(12% 또는 15%)이 적용됩니다.</p>
+<h2>English Key Takeaways</h2>
+<ul><li>Korea's 2026 pension account tax credit covers up to <strong>6 million won/year in a pension savings account (연금저축)</strong> and up to <strong>9 million won/year combined</strong> with an IRP (individual retirement pension). An IRP alone can also use the full 9 million won limit.</li><li>The credit rate is <strong>16.5% of contributions including local income tax</strong> (15% income tax) for employees with gross salary of 55 million won or less (or comprehensive income of 45 million won or less), and <strong>13.2%</strong> (12%) above that. Maximum tax savings: <strong>1,485,000 won</strong> and <strong>1,188,000 won</strong> respectively, capped by the taxpayer's final tax liability.</li><li>Contributions must be deposited by <strong>December 31, 2026</strong>. December 31 is a bank business day but a <strong>Korean stock market holiday</strong> (last trading day: December 30). IRP cutoffs at brokerages have historically been around 15:00–16:30, while pension savings accounts sometimes accept deposits later in the evening; completing deposits by December 29–30 is safest.</li><li><strong>Pension savings funds can hold up to 100% risky assets</strong> (stock ETFs), while <strong>IRP/DC accounts are capped at 70% risky assets</strong> with at least 30% in safe assets. A government plan announced October 29, 2026 would gradually ease the IRP limit, but the size, timing and legislation are not finalized as of December 16, 2026.</li><li><strong>IRP withdrawals before age 55 are restricted to statutory reasons</strong> (home purchase or jeonse deposit for the homeless, 6+ months of medical care, bankruptcy/rehabilitation within 5 years, disaster). Other early withdrawals require closing the account and paying <strong>16.5% other-income tax</strong> on credited contributions and gains. Pension savings accounts allow partial withdrawals with the same 16.5% tax; some brokers also offer collateral loans (about 50–60%), while IRP collateral loans are practically unavailable.</li><li>From age 55 with 5 years of account tenure, annual pension withdrawals within the limit — <strong>account value ÷ (11 − year number) × 120%</strong> — are taxed at <strong>5.5% (under 70), 4.4% (70–79), 3.3% (80+)</strong> including local income tax, and are separately taxed if private pension income is <strong>15 million won or less per year</strong>.</li><li><strong>From January 1, 2027</strong>, young adults aged 15–34 (with up to 6 years of military service deducted) receive a <strong>15% income tax credit (16.5% with local tax) on IRP contributions regardless of income</strong> — legislation passed December 2, 2026. Contributions made in December 2026 still follow 2026 rates (12% or 15%). The 6 million / 9 million won caps are unchanged.</li><li>Rollover of a matured ISA within 60 days adds an extra deduction limit of <strong>10% of the transferred amount, up to 3 million won</strong>, on top of the 9 million won cap.</li></ul>
+<h2>참고 자료</h2>
+<ul><li><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&amp;mi=6798">연금계좌 세액공제 — 국세청 세액계산흐름</a> (2026-12-16 확인)</li><li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=005903&amp;lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&amp;mode=11">소득세법 제59조의3(연금계좌세액공제) — 국가법령정보센터</a> (시행 2026-01-01, 법률 제21221호)</li><li><a href="https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11905&amp;mi=1318">연금계좌세액공제 자주묻는 Q&amp;A — 국세청</a> (2026-12-16 확인)</li><li><a href="https://www.fss.or.kr/fss/main/contents.do?menuNo=201012">연금수령·퇴직연금 세제 — 금융감독원 통합연금포털</a> (2026-12-16 확인)</li><li><a href="https://nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7888&amp;mi=6452">연금소득 과세 안내 — 국세청</a> (2026-12-16 확인)</li><li><a href="https://kbam.co.kr/fund/pension/guide/pension-account-investment-products-and-risk-asset-limits">연금계좌 투자 상품 종류와 위험자산 한도 — KB자산운용</a> (2026-07-15)</li><li><a href="https://blog.kbsec.com/%ed%87%b4%ec%a7%81%ec%97%b0%ea%b8%88/%ec%97%b0%eb%a7%90%ec%a0%95%ec%82%b0-%ec%84%b8%ec%95%a1%ea%b3%b5%ec%a0%9c-%ed%99%98%ea%b8%89/">IRP 연말정산 세액공제 환급 실전 가이드 — KB증권</a> (2026-08-28)</li><li><a href="https://www.imaeil.com/page/view/2026101310071052561">연금저축·IRP 세액공제, 900만원 채우면 최대 148만원 돌려받는다 — 매일신문</a> (2026-10-13)</li><li><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20160">퇴직연금 기능강화 방안 — 고용노동부 보도자료</a> (2026-10-29)</li><li><a href="https://www.jejutwn.com/news/article.html?no=465164">12월 31일 은행·관공서 업무, 증시는 휴장 — 제주타임스</a> (2026-12-03)</li><li><a href="https://issue-economy.com/post/youth-irp-tax-credit-rate-15">청년 IRP 세액공제율 15%, 2027년 납입분부터 소득 무관 — MAKE ISSUE</a> (2026-12-12)</li><li><a href="https://fundsupermarket.wooriib.com/fmb/FMB5160101/main.do">연금 담보대출 약관·한도 — 우리투자증권</a> (2026-12-16 확인)</li></ul>
+<p>숫자와 요건은 2026년 12월 16일 확인한 소득세법·국세청·금융감독원 안내 기준입니다. 금융사별 납입 마감 시각과 수수료, 2027년 개정 내용은 가입 금융사와 국가법령정보센터 공포본에서 최종 확인하세요. 개인의 실제 환급액은 총급여·결정세액·부양가족에 따라 달라집니다.</p>
+    </div>
+  </article>
+
+  <nav class="post-nav">
+    <a href="../index.html">← 글 목록</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 박준규 · <a href="https://github.com/wnsrb003">GitHub</a> · <a href="../privacy.html">개인정보처리방침</a> · <a href="../llms.txt">llms.txt</a> · <a href="../sitemap.xml">Sitemap</a></p>
+  </div>
+</footer>
+</body>
+</html>
