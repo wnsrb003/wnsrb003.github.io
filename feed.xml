@@ -5,8 +5,15 @@
     <link>https://wnsrb003.github.io/</link>
     <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026 국가건강검진 대상자 확인 3분 — 위내시경 8,691원인데 수면은 5만~31만 원, 안 받으면 과태료는 누구 몫인가</title>
+      <link>https://wnsrb003.github.io/posts/national-health-checkup-2026-sedation-cost-penalty.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/national-health-checkup-2026-sedation-cost-penalty.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2026년 국가건강검진 대상자 확인 방법과 실제로 돈이 나가는 지점을 정리했습니다. 일반검진은 공단 전액 부담 0원, 위암검진 위내시경은 상위 50% 8,691~8,983원·하위 50% 0원이고, 수면(진정)은 비급여로 전국 중앙값 5~6만 원(최고 31만 원)이 별도로 붙습니다. 20·30대 무료 항목, 공단검진과 종합검진 비교, 12월 31일 마감과 전년도 미수검자 추가신청, 사업주·근로자 과태료까지 공단·심평원 자료로 확인했습니다.</description>
+    </item>
     <item>
       <title>아이패드 에어 M4 vs 아이패드 프로 M5 대학생 필기 비교 2026 — 교육할인가·60Hz vs 120Hz·용량으로 고르기</title>
       <link>https://wnsrb003.github.io/posts/ipad-air-m4-vs-ipad-pro-m5-student-notes-2026.html</link>
