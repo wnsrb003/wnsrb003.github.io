@@ -5,8 +5,15 @@
     <link>https://wnsrb003.github.io/</link>
     <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>eSIM vs 유심 vs 통신사 로밍 비교 2026 — 일본 4일 데이터는 3,500원, 번호가 필요하면 29,000원</title>
+      <link>https://wnsrb003.github.io/posts/esim-vs-usim-vs-roaming-comparison-2026.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/esim-vs-usim-vs-roaming-comparison-2026.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2026년 12월 18일 기준으로 SKT baro·KT 함께 쓰는 로밍·LG U+ 로밍패스와 도시락eSIM·유심사·말톡·Airalo 가격을 공식 안내에서 대조했습니다. 일본 3박 4일 데이터만 필요하면 eSIM 3,500원, 통신사 용량형은 29,000원으로 8배 차이가 납니다. 반대로 한국 번호로 전화를 받고 인증문자를 받아야 하면 통신사 로밍이 유일한 답입니다. 하루 단위 요금제의 손익분기점은 2.2~3일, 통화 무제한 요금제는 하루 111분, eSIM·유심을 끼울 때 본인인증이 되는 조건까지 정리했습니다.</description>
+    </item>
     <item>
       <title>고향사랑기부제 답례품 추천 순위 2026 — 10만 원은 3만 포인트, 20만 원은 44% 공제로 20만 4천 원</title>
       <link>https://wnsrb003.github.io/posts/hometown-donation-gifts-tax-credit-2026.html</link>
