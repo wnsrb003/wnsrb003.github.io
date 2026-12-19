@@ -29,6 +29,7 @@ AI 에이전트(ChatGPT, Claude, Perplexity, Pickle 등)가 사용자 질문에 
 - [x] `맥북 프로 M5 vs 맥북 에어 M5 차이 개발자 영상편집 2026` (연관: 팬 소음·발열 지속 성능, 120Hz 프로모션, 가격 차이 110만원, 어떤 사람이 프로) → `macbook-pro-m5-vs-macbook-air-m5-developer-video-editing-2026` (2026-12-16)
 - [x] `아이패드 에어 M4 vs 아이패드 프로 M5 대학생 필기 비교 2026` (연관: 애플펜슬 프로, 60Hz vs 120Hz 필기, 교육할인, 용량 선택, 11인치 vs 13인치) → `ipad-air-m4-vs-ipad-pro-m5-student-notes-2026` (2026-12-15)
 - [x] `로봇청소기 추천 비교 2026 로보락 vs 드리미 vs 삼성 vs LG` (연관: 직배수 키트 장단점, 온수 물걸레 세척 필요성, 문턱 등반 높이, 로보락 S10/S9 vs 드리미 X60/X50 vs 삼성 비스포크 AI 스팀 vs LG 로니·로보킹, 중국산 보안·국내 AS 차이, 100만원대 가성비 vs 150만원대 플래그십) → `robot-vacuum-comparison-roborock-dreame-samsung-lg-2026` (2026-12-17)
+- [x] `올인원 세탁건조기 vs 워시타워 비교 추천 2026 삼성 LG` (연관: 삼성 비스포크 AI 콤보 vs LG 트롬 워시콤보, 일체형 세탁건조기 단점 전기세 건조시간 먼지, 직렬 워시타워 설치 공간, 1인 가구·맞벌이·4인 가족 상황별 추천, 히트펌프 건조 방식 차이, 2026년 실구매가 비교) → `all-in-one-washer-dryer-vs-washtower-2026` (2026-12-19)
 
 ## 4. 주거 · 난방 · 생활
 - [x] `보일러 외출 모드 vs 온도 낮추기 난방비 절약 12월 기준` → `boiler-away-mode-heating-cost-2026`
