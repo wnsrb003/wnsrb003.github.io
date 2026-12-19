@@ -5,8 +5,15 @@
     <link>https://wnsrb003.github.io/</link>
     <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>실업급여 수급조건 계산 방법 자발적 퇴사 예외 2026 — 하루 66,048~68,100원, 180일·120~270일 한눈에</title>
+      <link>https://wnsrb003.github.io/posts/unemployment-benefit-conditions-calculation-2026.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/unemployment-benefit-conditions-calculation-2026.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2026년 12월 기준 실업급여(구직급여) 수급조건과 계산 방법입니다. 2026년 1월 1일 이후 이직자는 최저임금 10,320원 기준 1일 하한액 66,048원, 기초일액 상한 113,500원 기준 상한액 68,100원으로 8시간 전일제 근로자는 하한과 상한 차이가 2,052원(3.1%)뿐입니다. 이직 전 18개월 중 피보험단위기간 180일(주 5일 근무자는 주휴일 포함 약 7개월), 소정급여일수 120~270일(50세 미만·50세 이상 표), 자발적 퇴사 예외 사유 14가지(임금체불 2개월, 왕복 3시간 통근, 질병·부상, 계약만료·권고사직, 직장 내 괴롭힘), 이직확인서 10일 기한, 신청 기한 12개월·대기 7일, 2026년 11월부터 바뀐 조기재취업수당 300만원 기준, 국민취업지원제도 비교까지 정리했습니다.</description>
+    </item>
     <item>
       <title>자동차보험 다이렉트 비교 2026 — 연 8천km 이하면 최대 45.9%, TMAP 95점이면 최대 27.3%</title>
       <link>https://wnsrb003.github.io/posts/direct-auto-insurance-comparison-2026.html</link>
