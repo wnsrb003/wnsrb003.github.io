@@ -5,8 +5,15 @@
     <link>https://wnsrb003.github.io/</link>
     <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>퇴직연금 DB형 vs DC형 vs IRP 차이 2026 — 전환 타이밍·중도인출 6가지·퇴직소득세 절세 총정리</title>
+      <link>https://wnsrb003.github.io/posts/retirement-pension-db-vs-dc-vs-irp-tax-2026.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/retirement-pension-db-vs-dc-vs-irp-tax-2026.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2026년 12월 22일 기준. 임금상승률이 운용수익률보다 높으면 DB형, 낮으면 DC형입니다. DB→DC 전환은 회사 규약에 따라 가능하지만 DC→DB로 되돌리기는 어렵고, 퇴직금은 55세 미만이면 IRP로 의무 이전(300만 원 이하·55세 이상 등 예외)됩니다. 중도인출 6가지 사유, 위험자산 70% 한도·디폴트옵션, 2026년부터 퇴직소득세 연금 수령 감면 30·40·50%와 퇴직금 1억·근속 20년 112만 원 계산 예시, 2027년 청년 퇴직연금 세액공제 15%까지 정리했습니다.</description>
+    </item>
     <item>
       <title>공기청정기 추천 비교 2026 — LG 퓨리케어 360 vs 삼성 비스포크 큐브 Air·블루스카이 vs 위닉스 타워프라임·제로S, 필터 유지비·평수별 용량·24시간 전기세 총정리</title>
       <link>https://wnsrb003.github.io/posts/air-purifier-comparison-lg-samsung-winix-filter-cost-2026.html</link>
