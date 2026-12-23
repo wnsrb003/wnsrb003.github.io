@@ -404,7 +404,7 @@ T2 장기주차장·예약주차장 셔틀(공항 02번)은 24시간 운행합�
 - [인천공항 택시 요금 정리 — 지금 여기는](https://nowyeogi.com/posts/incheon-airport-taxi-2026-10/) (2026-10-21: 서울역·명동 65,000~75,000원, 인터내셔널택시 정액)
 - [기름값 추이(오피넷 12/23) — 시세보다](https://siseboda.com/oil/fuel/gasoline) (2026-12-23 전국 휘발유 1,809.3원/L, 경유 1,801.2원/L)
 - [인천공항 가는 길 통행료 — 에어픽](https://www.xn--oh5b1bw17d.kr/guides/airport-toll/) (2026-12-18: 영종대교 3,200원, 인천대교 2,000원, 청라하늘대교 2,000원)
-- [[2026 달라지는 정책] 인천대교 통행료 63% 인하 — 대한민국 정책브리핑](https://www.korea.kr/news/policyFocusView.do?newsId=148958242&pkgId=49500831) (소형 5,500→2,000원)
+- [2026 달라지는 정책 — 인천대교 통행료 63% 인하 — 대한민국 정책브리핑](https://www.korea.kr/news/policyFocusView.do?newsId=148958242&pkgId=49500831) (소형 5,500→2,000원)
 - [단독 인천공항 주차료 10년 만에 인상 추진 — 한국일보](https://www.hankookilbo.com/news/article/A2026030311090003009) (2026-03-04: 인상 추진 보도, 공항버스·통행료 배경)
 - [인천공항 예약주차장 취소·보증금 — Yarrrr!](https://yarrrr.com/incheon-airport-parking-reservation-cancel-deposit-refund/) (2026-12-22: 100·50·0%, 영업일 5일 자동 취소)
 - [인천공항 예약주차장 취소·12월 개정 규정 — 답부터](https://dapbuteo.tistory.com/11) (2026-12-15: 12월 1일 개정 약관, 지연취소 주의사항)
