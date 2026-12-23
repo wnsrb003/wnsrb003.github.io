@@ -5,8 +5,15 @@
     <link>https://wnsrb003.github.io/</link>
     <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>주택청약통장 해지 vs 유지 2026 — 월 25만원 납입인정한도·연 300만원 소득공제·금리·청년주택드림 전환 총정리</title>
+      <link>https://wnsrb003.github.io/posts/housing-subscription-account-keep-vs-cancel-250k-limit-2026.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/housing-subscription-account-keep-vs-cancel-250k-limit-2026.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+      <description>주택청약통장 해지 vs 유지, 2026년 12월 기준. 월 25만 원 납입인정한도와 10만 원 비교, 민영주택 예치금 표, 연 300만 원의 40% 소득공제·5년 내 해지 6.6% 추징, 금리 2.3~3.1%·청년주택드림(4.5%) 전환, 담보대출까지 정리했습니다.</description>
+    </item>
     <item>
       <title>식기세척기 추천 비교 2026 — LG 디오스 오브제컬렉션 vs 삼성 비스포크 vs SK매직, 6인용·12인용·14인용 가격·설치 조건·월 유지비·건조 방식 총정리</title>
       <link>https://wnsrb003.github.io/posts/dishwasher-comparison-lg-samsung-skmagic-2026.html</link>
