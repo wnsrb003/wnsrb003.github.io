@@ -3,20 +3,22 @@
 <body style="font-family:sans-serif;padding:20px;background:#fff">
 <h1 id="title">Clipboard helper</h1>
 <p id="status">loading...</p>
-<textarea id="ta" style="width:100%;height:50vh;font-size:12px"></textarea><br>
-<button id="copy" style="font-size:22px;padding:12px 28px;margin-top:10px">copy</button>
+<button id="copy" style="font-size:26px;padding:14px 32px;margin-top:10px">copy</button>
 <script>
 const file = decodeURIComponent(location.hash.slice(1));
-const ta = document.getElementById('ta');
-const st = document.getElementById('status');
+let text = '';
 fetch('/' + file + '?v=' + Date.now(), {cache:'no-store'}).then(r => r.text()).then(t => {
-  ta.value = t;
+  text = t;
   document.getElementById('title').textContent = 'helper: ' + file;
-  st.textContent = file + ' loaded, ' + t.length + ' chars';
+  document.getElementById('status').textContent = file + ' loaded, ' + t.length + ' chars';
   document.getElementById('copy').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(ta.value); st.textContent = 'copied ' + ta.value.length + ' chars'; }
-    catch (e) { ta.focus(); ta.select(); const ok = document.execCommand('copy'); st.textContent = 'execCopy ' + ok + ' ' + ta.value.length + ' chars'; }
+    try { await navigator.clipboard.writeText(text); document.getElementById('status').textContent = 'copied ' + text.length + ' chars'; }
+    catch (e) {
+      const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+      const ok = document.execCommand('copy'); ta.remove();
+      document.getElementById('status').textContent = 'execCopy ' + ok + ' ' + text.length + ' chars';
+    }
   });
-}).catch(e => { st.textContent = 'error ' + e; });
+});
 </script>
 </body></html>
