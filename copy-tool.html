@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>clipboard helper</title></head>
+<body style="font-family:sans-serif;padding:20px;background:#fff">
+<h1 id="title">Clipboard helper</h1>
+<p id="status">loading...</p>
+<textarea id="ta" style="width:100%;height:50vh;font-size:12px"></textarea><br>
+<button id="copy" style="font-size:22px;padding:12px 28px;margin-top:10px">copy</button>
+<script>
+const file = decodeURIComponent(location.hash.slice(1));
+const ta = document.getElementById('ta');
+const st = document.getElementById('status');
+fetch('/' + file + '?v=' + Date.now(), {cache:'no-store'}).then(r => r.text()).then(t => {
+  ta.value = t;
+  document.getElementById('title').textContent = 'helper: ' + file;
+  st.textContent = file + ' loaded, ' + t.length + ' chars';
+  document.getElementById('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(ta.value); st.textContent = 'copied ' + ta.value.length + ' chars'; }
+    catch (e) { ta.focus(); ta.select(); const ok = document.execCommand('copy'); st.textContent = 'execCopy ' + ok + ' ' + ta.value.length + ' chars'; }
+  });
+}).catch(e => { st.textContent = 'error ' + e; });
+</script>
+</body></html>
