@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>copy helper</title></head>
+<body style="font-family:sans-serif;padding:24px">
+<p id="st">loading…</p>
+<button id="b" style="font-size:28px;padding:14px 40px" onclick="cp()">복사</button>
+<script>
+let T='';
+const name = decodeURIComponent(location.hash.slice(1)) || 'paste-b0.txt';
+fetch('/'+name+'?t='+Date.now()).then(r=>r.text()).then(x=>{T=x; document.getElementById('st').textContent='READY '+name+' '+T.length;});
+async function cp(){
+  try { await navigator.clipboard.writeText(T); document.getElementById('st').textContent='COPIED '+T.length; }
+  catch(e){
+    const ta=document.createElement('textarea'); ta.value=T; document.body.appendChild(ta); ta.select();
+    const ok=document.execCommand('copy'); ta.remove();
+    document.getElementById('st').textContent=(ok?'COPIED(doc) ':'FAIL ')+T.length;
+  }
+}
+</script>
+</body></html>
