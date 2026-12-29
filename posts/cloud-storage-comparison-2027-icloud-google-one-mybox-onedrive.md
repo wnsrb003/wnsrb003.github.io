@@ -367,34 +367,34 @@ A. 네이버 MYBOX 30GB(메일 분배분 포함)가 가장 크고, Google 15GB, 
 
 ## 참고 자료
 
-- Apple — iCloud+ 요금제 및 가격(대한민국, 2026-12-15 게시): https://support.apple.com/ko-kr/108047
-- Apple — iCloud+ 소개·가족 공유: https://www.apple.com/kr/icloud/
-- Apple — iCloud+ 요금제 다운그레이드 또는 취소하기: https://support.apple.com/ko-kr/108318
-- Apple — iCloud 약관(용량 초과 시 30일 통지 삭제 조항): https://www.apple.com/kr/legal/internet-services/icloud/kr/terms.html
-- Apple — 공유 앨범 제한(iOS 27 변경, 2026-12-22 게시): https://support.apple.com/ko-kr/148868
-- Apple — 공유 앨범 업그레이드하기(2026-09-17 게시): https://support.apple.com/ko-kr/108916
-- Apple — iCloud 사진 설정 및 저장 공간 최적화: https://support.apple.com/ko-kr/108782
-- Apple — Apple One(한국 요금·구성): https://www.apple.com/kr/apple-one/
-- Google One — 요금제 및 가격(대한민국): https://one.google.com/intl/ko_kr/about/
-- Google One 고객센터 — Google 스토리지 작동 방식(2년 초과 삭제 정책): https://support.google.com/googleone/answer/9312312?hl=ko
-- Google 계정 고객센터 — 구매, 취소 및 환불 정책: https://support.google.com/accounts/answer/2736362?hl=ko
-- Google One 고객센터 — 가족과 스토리지 공유: https://support.google.com/googleone/answer/9004015?hl=ko
-- Google 포토 고객센터 — 사진 및 동영상의 백업 화질 선택하기: https://support.google.com/photos/answer/6220791?hl=ko
-- Google 포토 고객센터 — Google 포토 활동 및 저장용량 정보: https://support.google.com/photos/answer/10100180?hl=ko
-- Google 포토 고객센터 — AI 포토 검색(일부 지역만 제공): https://support.google.com/photos/answer/15318661?hl=ko
-- 네이버 MYBOX — MYBOX+ 상품 안내·요금·FAQ: https://mybox.naver.com/about/product?tab=mybox
-- 네이버 MYBOX — MYBOX+ 소개(용량 나눠쓰기·혜택): https://help.naver.com/service/5594/contents/23905?lang=ko&osType=COMMONOS
-- 네이버 MYBOX — 서비스 이용약관(2026-08-11 적용, 휴면 정책): https://mybox.naver.com/about/terms/service
-- 네이버 멤버십 — 요금 및 MYBOX 80GB 혜택: https://nid.naver.com/membership
-- 네이버 MYBOX — 사진 검색 기능 소개: https://help.naver.com/service/5594/contents/2251?osType=PC
-- Microsoft — Microsoft 365 플랜 비교(한국 가격): https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products
-- Microsoft — Microsoft 365 저장소 변경 내용(2026-10-08 공유 저장소): https://support.microsoft.com/ko-kr/onedrive/changes-to-microsoft-365-storage
-- Microsoft — Microsoft 스토리지 할당량: https://support.microsoft.com/ko-kr/onedrive/microsoft-storage-quotas
-- Microsoft — Microsoft 365 구독이 만료되면 어떻게 되나요: https://support.microsoft.com/ko-kr/accounts-billing/subscriptions/what-happens-when-my-microsoft-365-subscription-expires
-- 삼성 클라우드 — OneDrive와 갤러리 동기화 종료 안내(2026-09-30): https://www.samsungcloud.com/ko/about/sync-with-onedrive-ending-soon
-- Microsoft — Changes to Samsung Gallery sync and OneDrive: https://support.microsoft.com/en-us/onedrive/changes-to-samsung-gallery-sync-and-onedrive
-- Dropbox — 요금제(한국어): https://www.dropbox.com/ko/plans
-- 다나와 — 삼성전자 포터블 SSD T7 Shield 2TB 가격: https://prod.danawa.com/info/?cate=11230139&pcode=17056706
-- 다나와 DPG — 외장 SSD 가격 부담, 대안은 없을까?(2026-11-17): https://dpg.danawa.com/mobile/news/view?boardSeq=63&listSeq=6083179
-- 다나와 — Synology DS223j 4TB 가격: https://prod.danawa.com/info/?cate=112789&pcode=21521045
-- LG U+ — 유플러스 구글 원(Google One) 부가서비스 요금: https://www.lguplus.com/mobile/plan/addon/addon-digitalcontent/Z020251101
+- [Apple — iCloud+ 요금제 및 가격(대한민국, 2026-12-15 게시)](https://support.apple.com/ko-kr/108047)
+- [Apple — iCloud+ 소개·가족 공유](https://www.apple.com/kr/icloud/)
+- [Apple — iCloud+ 요금제 다운그레이드 또는 취소하기](https://support.apple.com/ko-kr/108318)
+- [Apple — iCloud 약관(용량 초과 시 30일 통지 삭제 조항)](https://www.apple.com/kr/legal/internet-services/icloud/kr/terms.html)
+- [Apple — 공유 앨범 제한(iOS 27 변경, 2026-12-22 게시)](https://support.apple.com/ko-kr/148868)
+- [Apple — 공유 앨범 업그레이드하기(2026-09-17 게시)](https://support.apple.com/ko-kr/108916)
+- [Apple — iCloud 사진 설정 및 저장 공간 최적화](https://support.apple.com/ko-kr/108782)
+- [Apple — Apple One(한국 요금·구성)](https://www.apple.com/kr/apple-one/)
+- [Google One — 요금제 및 가격(대한민국)](https://one.google.com/intl/ko_kr/about/)
+- [Google One 고객센터 — Google 스토리지 작동 방식(2년 초과 삭제 정책)](https://support.google.com/googleone/answer/9312312?hl=ko)
+- [Google 계정 고객센터 — 구매, 취소 및 환불 정책](https://support.google.com/accounts/answer/2736362?hl=ko)
+- [Google One 고객센터 — 가족과 스토리지 공유](https://support.google.com/googleone/answer/9004015?hl=ko)
+- [Google 포토 고객센터 — 사진 및 동영상의 백업 화질 선택하기](https://support.google.com/photos/answer/6220791?hl=ko)
+- [Google 포토 고객센터 — Google 포토 활동 및 저장용량 정보](https://support.google.com/photos/answer/10100180?hl=ko)
+- [Google 포토 고객센터 — AI 포토 검색(일부 지역만 제공)](https://support.google.com/photos/answer/15318661?hl=ko)
+- [네이버 MYBOX — MYBOX+ 상품 안내·요금·FAQ](https://mybox.naver.com/about/product?tab=mybox)
+- [네이버 MYBOX — MYBOX+ 소개(용량 나눠쓰기·혜택)](https://help.naver.com/service/5594/contents/23905?lang=ko&osType=COMMONOS)
+- [네이버 MYBOX — 서비스 이용약관(2026-08-11 적용, 휴면 정책)](https://mybox.naver.com/about/terms/service)
+- [네이버 멤버십 — 요금 및 MYBOX 80GB 혜택](https://nid.naver.com/membership)
+- [네이버 MYBOX — 사진 검색 기능 소개](https://help.naver.com/service/5594/contents/2251?osType=PC)
+- [Microsoft — Microsoft 365 플랜 비교(한국 가격)](https://www.microsoft.com/ko-kr/microsoft-365/buy/compare-all-microsoft-365-products)
+- [Microsoft — Microsoft 365 저장소 변경 내용(2026-10-08 공유 저장소)](https://support.microsoft.com/ko-kr/onedrive/changes-to-microsoft-365-storage)
+- [Microsoft — Microsoft 스토리지 할당량](https://support.microsoft.com/ko-kr/onedrive/microsoft-storage-quotas)
+- [Microsoft — Microsoft 365 구독이 만료되면 어떻게 되나요](https://support.microsoft.com/ko-kr/accounts-billing/subscriptions/what-happens-when-my-microsoft-365-subscription-expires)
+- [삼성 클라우드 — OneDrive와 갤러리 동기화 종료 안내(2026-09-30)](https://www.samsungcloud.com/ko/about/sync-with-onedrive-ending-soon)
+- [Microsoft — Changes to Samsung Gallery sync and OneDrive](https://support.microsoft.com/en-us/onedrive/changes-to-samsung-gallery-sync-and-onedrive)
+- [Dropbox — 요금제(한국어)](https://www.dropbox.com/ko/plans)
+- [다나와 — 삼성전자 포터블 SSD T7 Shield 2TB 가격](https://prod.danawa.com/info/?cate=11230139&pcode=17056706)
+- [다나와 DPG — 외장 SSD 가격 부담, 대안은 없을까?(2026-11-17)](https://dpg.danawa.com/mobile/news/view?boardSeq=63&listSeq=6083179)
+- [다나와 — Synology DS223j 4TB 가격](https://prod.danawa.com/info/?cate=112789&pcode=21521045)
+- [LG U+ — 유플러스 구글 원(Google One) 부가서비스 요금](https://www.lguplus.com/mobile/plan/addon/addon-digitalcontent/Z020251101)
