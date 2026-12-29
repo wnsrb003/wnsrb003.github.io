@@ -5,8 +5,15 @@
     <link>https://wnsrb003.github.io/</link>
     <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>클라우드 스토리지 구독 비교 2027 — iCloud+ vs Google One vs 네이버 마이박스 vs OneDrive 가격·가족공유·사진 백업·AI 기능 총정리</title>
+      <link>https://wnsrb003.github.io/posts/cloud-storage-comparison-2027-icloud-google-one-mybox-onedrive.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/cloud-storage-comparison-2027-icloud-google-one-mybox-onedrive.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2026년 12월 29일 기준 iCloud+ 2TB 14,000원, Google One 2TB 11,900원, 네이버 MYBOX 2TB 11,000원, Microsoft 365 Family 2TB 공유 15,500원. 가족 공유·사진 백업·해지 정책까지 비교.</description>
+    </item>
     <item>
       <title>아파트·오피스텔 관리비 평균 비교 2027 — 평수별 관리비·장기수선충당금 환급·에너지 캐시백·관리비 할인카드 총정리</title>
       <link>https://wnsrb003.github.io/posts/apartment-officetel-maintenance-fee-comparison-2027-guide.html</link>
