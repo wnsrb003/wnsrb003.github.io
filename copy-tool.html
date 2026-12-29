@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>copy tool</title>
+<style>
+  body{font-family:sans-serif;margin:20px;background:#f7f7f7}
+  textarea{width:100%;height:220px;font-size:13px}
+  button{font-size:20px;padding:10px 30px;margin-top:10px;cursor:pointer}
+  #status{font-weight:bold;margin:10px 0}
+</style>
+</head>
+<body>
+<h1>paste buffer</h1>
+<div id="status">LOADING</div>
+<textarea id="ta" aria-label="buffer"></textarea>
+<button id="btn" type="button">복사</button>
+<script>
+async function load(){
+  var f = location.hash.slice(1) || 'paste-b0.txt';
+  try {
+    var r = await fetch(f + '?t=' + Date.now());
+    var t = await r.text();
+    document.getElementById('ta').value = t;
+    document.getElementById('status').textContent = 'READY ' + t.length + ' ' + f;
+  } catch (e) {
+    document.getElementById('status').textContent = 'ERROR ' + e;
+  }
+}
+function copy(){
+  var ta = document.getElementById('ta');
+  ta.focus(); ta.select();
+  navigator.clipboard.writeText(ta.value).then(function(){
+    document.getElementById('status').textContent = 'COPIED ' + ta.value.length;
+  }).catch(function(){
+    document.execCommand('copy');
+    document.getElementById('status').textContent = 'COPIED-FALLBACK ' + ta.value.length;
+  });
+}
+document.getElementById('btn').addEventListener('click', copy);
+window.addEventListener('hashchange', load);
+load();
+</script>
+</body>
+</html>
