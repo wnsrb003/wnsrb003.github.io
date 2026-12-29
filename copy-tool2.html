@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>copy tool 2</title>
+<style>
+  body{font-family:sans-serif;margin:20px;background:#f7f7f7}
+  button{font-size:20px;padding:10px 30px;margin-top:10px;cursor:pointer}
+  #status{font-weight:bold;margin:10px 0}
+</style>
+</head>
+<body>
+<h1>paste buffer 2</h1>
+<div id="status">LOADING</div>
+<button id="btn" type="button">복사</button>
+<script>
+var buf = '';
+async function load(){
+  var f = location.hash.slice(1) || 'paste-b0.txt';
+  try {
+    var r = await fetch(f + '?t=' + Date.now());
+    buf = await r.text();
+    document.getElementById('status').textContent = 'READY ' + buf.length + ' ' + f;
+  } catch (e) {
+    document.getElementById('status').textContent = 'ERROR ' + e;
+  }
+}
+function copy(){
+  navigator.clipboard.writeText(buf).then(function(){
+    document.getElementById('status').textContent = 'COPIED ' + buf.length;
+  }).catch(function(e){
+    document.getElementById('status').textContent = 'COPYFAIL ' + e;
+  });
+}
+document.getElementById('btn').addEventListener('click', copy);
+window.addEventListener('hashchange', load);
+load();
+</script>
+</body>
+</html>
