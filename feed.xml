@@ -5,8 +5,15 @@
     <link>https://wnsrb003.github.io/</link>
     <description>백엔드 개발과 자동화에 관한 짧은 기록</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://wnsrb003.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>전월세 계약갱신청구권 vs 묵시적 갱신 vs 재계약 비교 2027 — 5% 상한 계산, 중도퇴실 복비·해지 통보 3개월, 집주인 실거주 거절·손해배상 총정리</title>
+      <link>https://wnsrb003.github.io/posts/lease-renewal-right-vs-implicit-renewal-2027-guide.html</link>
+      <guid isPermaLink="true">https://wnsrb003.github.io/posts/lease-renewal-right-vs-implicit-renewal-2027-guide.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+      <description>2026년 12월 31일 기준. 주택임대차보호법의 계약갱신요구권(만료 6~2개월 전 행사, 1회·2년, 5% 상한)과 묵시적 갱신(같은 조건 2년, 3개월 해지 통보), 합의 재계약의 차이를 비교하고, 환산보증금으로 5% 상한 계산하는 법, 실거주 거절 시 손해배상 산식(3개월분·차액 2년분), 중도퇴실 중개보수 부담, 2027년 전세대출·월세 세액공제 변경까지 정리합니다.</description>
+    </item>
     <item>
       <title>노트북 추천 비교 2027 — 대학생·직장인·개발자용 맥북 vs 갤럭시북 vs LG 그램 vs 가성비 윈도우 (무게·배터리·RAM·가격 총정리)</title>
       <link>https://wnsrb003.github.io/posts/laptop-comparison-recommendation-2027-macbook-galaxybook-lg-gram-windows.html</link>
