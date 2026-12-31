@@ -327,7 +327,7 @@ image_alt: 밝은 원목 책상 위에 색색의 태그가 달린 세 벌의 열
 - [대법원 2026. 9. 10. 선고 2026다203203 (실거주 거절 후 제3자 임대·정당한 사유)](https://www.law.go.kr/precInfoP.do?precSeq=625903)
 - [서울서부지방법원 2026. 4. 10. 선고 2025나1348 (실거주 거절 후 재임대 손해배상)](https://www.law.go.kr/LSW/precInfoP.do?precSeq=626293)
 - [헌법재판소 2024. 7. 18. 선고 2024헌바16 전원재판부 (손해배상 조항 합헌)](https://www.law.go.kr/LSW/detcInfoP.do?detcSeq=192139)
-- [대법원 2024. 1. 11. 선고 2023다258672 (갱신요구·해지통지 3개월 기산)](https://www.law.go.kr/%ED%8C%90%EB%A1%80/(2023%EB%8B%A4258672))
+- [대법원 2024. 1. 11. 선고 2023다258672 (갱신요구·해지통지 3개월 기산)](https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282023%EB%8B%A4258672%29)
 - [대법원 2021. 12. 30. 선고 2021다263229 (기한 도과 갱신요구)](https://www.law.go.kr/LSW/precInfoP.do?precSeq=219821)
 - [공인중개사법 시행규칙 제20조·별표 1 주택 중개보수 상한요율 (시행 2026. 8. 28.)](https://www.law.go.kr/LSW/lsLinkProc.do?joNo=002000&lsClsCd=L&lsNm=%EA%B3%B5%EC%9D%B8%EC%A4%91%EA%B0%9C%EC%82%AC%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99&mode=11)
 - [대구광역시 — 주택 중개보수 요율표·거래금액 산정](https://www.daegu.go.kr/build/index.do?menu_id=00001346)
