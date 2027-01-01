@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://wnsrb003.github.io/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
@@ -12,7 +12,12 @@
   </url>
   <url>
     <loc>https://wnsrb003.github.io/privacy.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wnsrb003.github.io/posts/overseas-hotel-booking-site-comparison-2027-agoda-booking-hotels-trip.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
